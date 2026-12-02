@@ -93,14 +93,9 @@ a{color:var(--tx)}a:hover{color:#B4A9B8}
 .grigliaM svg{display:block;width:54%;height:auto;fill:currentColor}
 @media (hover: hover){.grigliaM button:hover{color:#7D8466}}
 .grigliaM button.on{background:#3E2A3D;color:#EEE6DA}
-.coloriM{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}
-.provaM{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:24px;aspect-ratio:1/1;padding:clamp(22px,3vw,48px);background:#F6F2EC;color:#3E2A3D;font-family:Raleway,sans-serif}
-.provaM p{margin:0}
-.provaM .grande{font-weight:200;font-size:clamp(38px,5vw,84px);line-height:1;letter-spacing:-.02em}
-.provaM .grande i{font-weight:400}
-.provaM .piccolo{font-size:13px;font-weight:300;letter-spacing:.03em}
-.tintaM{display:flex;flex-direction:column;outline:1px solid rgba(var(--ln),.16);outline-offset:-1px}
-.tintaM span{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 clamp(14px,1.6vw,24px);min-height:0;font-family:Raleway,sans-serif;font-size:13px;font-weight:300;letter-spacing:.03em;transition:flex-grow .5s cubic-bezier(.2,.8,.2,1)}
+.coloriM{grid-template-columns:minmax(0,1fr)}
+.tintaM{display:flex;flex-direction:row;height:min(46svh,420px);outline:1px solid rgba(var(--ln),.16);outline-offset:-1px}
+.tintaM span{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:4px;padding:clamp(14px,1.6vw,24px) clamp(10px,1.2vw,20px);min-width:0;min-height:0;overflow:hidden;white-space:nowrap;font-family:Raleway,sans-serif;font-size:13px;font-weight:300;letter-spacing:.03em;transition:flex-grow .5s cubic-bezier(.2,.8,.2,1)}
 .tintaM b{font-weight:400}
 @media (hover: hover){.tintaM span:hover{flex-grow:30 !important}}
 .primaM{position:relative;width:min(100%,520px,calc(84svh * .6664));aspect-ratio:933/1400;overflow:hidden;--p:50%;-webkit-user-select:none;user-select:none}
@@ -147,10 +142,9 @@ a{color:var(--tx)}a:hover{color:#B4A9B8}
 .fraseM{font-size:12vw}
 .palcoM{height:min(110vw,72svh)}
 .iconeM,.coloriM{grid-template-columns:1fr}
-.provaM{aspect-ratio:auto;min-height:0;gap:56px}
 .tavolaM{aspect-ratio:auto;height:90vw;align-self:start}
-.tintaM{height:min(92vw,420px)}
-.tintaM span{font-size:12px}
+.tintaM{flex-direction:column;height:min(92vw,420px)}
+.tintaM span{flex-direction:row;align-items:center;justify-content:space-between;gap:12px;padding:0 14px;font-size:12px}
 .compoW{padding-bottom:0;display:flex;justify-content:center}
 .compoW .browserM{display:none}
 .compoW .telM{position:relative;width:min(72vw,300px)}
@@ -321,9 +315,8 @@ if(v>=1){c.classList.add('via');setTimeout(function(){c.remove()},700);return}re
       <sc-for list="{{icone}}" as="c" hint-placeholder-count="16"><button type="button" class="{{c.cls}}" onClick="{{c.scegli}}" aria-label="{{c.nome}}" aria-pressed="{{c.on}}" title="{{c.nome}}"><svg viewBox="{{c.v}}" aria-hidden="true"><path fill-rule="evenodd" d="{{c.d}}"/></svg></button></sc-for>
     </div>
   </section>
-  <section class="blocco7 rivela"><p class="et7">Colori e carattere</p><p class="tx7">Quattro colori, prugna, avorio, oliva e lavanda, usati con calma: molto chiaro, poco scuro, pochissimo colore. Un solo carattere, il Raleway, leggero nel tondo e con il corsivo come accento sulla seconda parte della frase.</p></section>
+  <section class="blocco7 rivela"><p class="et7">I colori</p><p class="tx7">Quattro colori, prugna, avorio, oliva e lavanda, usati con calma: molto chiaro, poco scuro, pochissimo colore.</p></section>
   <section class="imm7 coloriM rivela">
-    <div class="provaM"><p class="grande">Abbraccia<br><i>il tuo equilibrio</i></p><p class="piccolo">Raleway · ExtraLight 200 · corsivo 400</p></div>
     <div class="tintaM" role="list" aria-label="I colori di Mind e le loro proporzioni">
       <span role="listitem" style="flex: 40 1 0; background: #F6F2EC; color: #3E2A3D"><b>Carta</b>#F6F2EC</span>
       <span role="listitem" style="flex: 25 1 0; background: #EEE6DA; color: #3E2A3D"><b>Avorio</b>#EEE6DA</span>
