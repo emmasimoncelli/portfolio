@@ -1,0 +1,67 @@
+# Portfolio di Emma Simoncelli — istruzioni per Claude Code
+
+Sito statico del portfolio di Emma Simoncelli, graphic designer (Riccione).
+Online su GitHub Pages: https://emmasimoncelli.github.io/portfolio/ (repository `emmasimoncelli/portfolio`, ramo `main`).
+
+## Come lavorare con Emma
+- Parla in **italiano**, in modo semplice. Emma è una designer, non una programmatrice: spiega cosa hai fatto senza gergo tecnico.
+- Le domande falle sempre **a risposta multipla**.
+- Cambia **solo** quello che Emma chiede. "Troppi spazi" vuol dire ridurre i margini, non cambiare i colori.
+- **Testi dei progetti**: li ha scritti Emma, vanno usati parola per parola. Se serve cambiarli, proponi prima il testo nuovo e aspetta il suo ok.
+- **Proposte grafiche nuove**: mostrale prima (screenshot o anteprima locale) e pubblica solo dopo il suo ok.
+- **Non eliminare mai niente** dalle cartelle di Emma sul suo computer e chiedi sempre il consenso prima di toccare file suoi.
+- Foto di Emma: chiedi prima di modificarla.
+- Dopo ogni modifica approvata: commit e `git push` su `main` (GitHub Pages pubblica da solo in 1-2 minuti).
+
+## Regole del sito
+- Responsive obbligatorio: ogni immagine mostra il soggetto intero, il testo non si sovrappone mai alle immagini.
+- Le animazioni partono **sempre**, anche con "Riduci movimento" attivo (scelta di Emma).
+- Il sito si apre sempre dall'inizio: niente `#progetti` negli indirizzi. I link "Progetti/Contatti" dalle pagine progetto salvano la destinazione in `sessionStorage('vai')` e portano a `index.html` pulito.
+- Niente numero di telefono di Emma sul sito.
+- Tutte le pagine progetto sono coordinate: testata con titolo, breve descrizione, riga info, pulsante "Approfondisci +", sotto le immagini del progetto, poi le sezioni (etichetta + testo + immagini), in fondo "Progetto successivo".
+- Tema chiaro di base (#EEF0F2, testo #141414) con interruttore chiaro/scuro (classe `scuro` su `<html>`, salvato in `localStorage('tema')`).
+- Viola del sito: stella #8C5CFF; barra che ricompare scorrendo in su #4B1F8F; catalogo CV dorsi #4B1F8F, contenuto aperto #6236C4.
+
+## Fonti e diciture (da rispettare)
+- **Underground**: "Pub a San Marino" (MAI "cliente reale" né "amico"). Logo 2025, sito web 2026: riga info "Pub a San Marino · 2025–2026 · Logo e sito web". Emma ha fatto anche il web design del sito del pub: https://emmasimoncelli.github.io/underground/ (repository separato).
+- **Mind**: centro estetico e olistico, sempre "Mind" con la maiuscola, NON nominare la proprietaria.
+- **Acito** ed **Edicola 518**: progetti universitari con Marco Bruni e Riccardo Giordani, Laboratorio di comunicazione 3, UniRSM, A.A. 2024-2025, prof.ssa Lucia Roscini con Sara Guazzarini. Il temporary store di Edicola 518 c'è stato davvero (21 febbraio 2025).
+- **Leave the Spikes to the Punks**: workshop con Antonio Colomboni.
+
+## Struttura dei file
+| File | Cosa contiene |
+|---|---|
+| `index.html` | About me: caricamento con stella, nastro di anteprime animate e trascinabili, foto, testo, indice progetti, catalogo CV (Work, Education, Software, Skills), contatti |
+| `underground.html` | Underground (brand identity & web design) |
+| `tesi.html` | Let's stop trying to make all the edges smooth (tesi, editorial) |
+| `mind.html` | Mind (brand identity) |
+| `leave-the-spikes.html` | Leave the Spikes to the Punks (poster) |
+| `acito.html` | Acito (editorial) |
+| `edicola518.html` | Edicola 518 (poster design & visuals) |
+| `dc.js` | Piccolo motore che fa funzionare le pagine (vedi sotto) |
+| `a/` | Immagini e video, con nomi in codice. `a/ELENCO.md` dice da quale file originale viene ciascuno e dove è usato |
+| `favicon.svg`, `favicon-180.png`, `og.png` | Icona e immagine di condivisione |
+
+Ordine dei progetti (indice e "Progetto successivo"): Underground → Tesi → Mind → Leave the Spikes → Acito → Edicola 518 → di nuovo Underground.
+
+## Com'è fatto il codice
+Le pagine sono nate da una tela di design e poi esportate. Ogni pagina `.html` contiene:
+- un blocco `<style>` con tutto il CSS della pagina;
+- un template con segnaposto `{{nome}}` e cicli `<sc-for>`;
+- una classe `Component extends DCLogic` con lo stato (`this.state`), i dati (liste di immagini, testi dell'indice ecc.) e `renderVals()` che restituisce i valori per il template e avvia le animazioni.
+`dc.js` legge il template, lo riempie con i valori e lo ridisegna quando cambia lo stato (`this.setState(...)`).
+
+Quindi: i testi fissi e il CSS si cambiano direttamente nell'HTML; liste e dati (indice progetti, foto dei nastri, voci del CV) stanno nella classe JavaScript in fondo alla pagina.
+
+## Anteprima in locale
+```
+python3 -m http.server 8000
+```
+poi apri http://localhost:8000/ (e per esempio http://localhost:8000/underground.html). Controlla sempre sia la larghezza da computer sia quella da telefono (circa 390 px) prima di pubblicare.
+
+## Pubblicare
+```
+git add -A
+git commit -m "descrizione breve in italiano"
+git push origin main
+```
