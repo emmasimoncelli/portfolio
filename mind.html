@@ -12,6 +12,9 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://emmasimoncelli.github.io/portfolio/og.png">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,200;0,300;0,400;1,400&display=swap">
 <style>
 @font-face{font-family:'Switzer';src:url(a/8f98dc3defd3cea23b425beed1afd08f.ttf) format('truetype');font-weight:100 900;font-style:normal;font-display:swap}
 body{margin:0;background: var(--sf)}
@@ -67,31 +70,89 @@ a{color:var(--tx)}a:hover{color:#B4A9B8}
 *{cursor:auto !important}
 }
 .tendinaI .btn-menu:hover,.tendinaI a:hover,.tendina .btn-menu:hover,.tendina a:hover{color:#C9A8FF}
-@property --mx{syntax:'<number>';inherits:true;initial-value:0}
-@property --my{syntax:'<number>';inherits:true;initial-value:0}
-.scena5{position:relative;overflow:hidden}
-.figura5{position:absolute;right:-7%;top:2%;height:122%;aspect-ratio:107.65/114.72;-webkit-mask:url(a/ace5aa989904e2ef6cdb4d3717bcd614.svg) center/contain no-repeat;mask:url(a/ace5aa989904e2ef6cdb4d3717bcd614.svg) center/contain no-repeat;background:#2A2230}
-.dentro5{position:absolute;inset:-8%;transform:translate(calc(var(--fx,0) * -5%), calc(var(--fy,0) * -5%)) scale(1.04);transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
-.figura5 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:dissolvi5 24s linear infinite}
-@keyframes dissolvi5{0%{opacity:0;transform:scale(1.08)}5%{opacity:1}17%{opacity:1}22%{opacity:0;transform:scale(1)}100%{opacity:0;transform:scale(1)}}
-.testo5{position:absolute;left:0;bottom:0;display:flex;flex-direction:column;gap:3vh;z-index:2}
-.frase5{margin:0;font-weight:900;font-size:min(7vw, 11vh);line-height:.88;letter-spacing:-.045em;text-transform:uppercase;color:var(--tx)}
-.frase5 span{color:#B4A9B8}
-.logo5{width:min(16vw,200px);height:auto}
-.compo5{position:relative;width:min(100%,860px);height:min(calc(100vh - 150px),660px);--mx:0;--my:0;animation:fluttua5 9s ease-in-out infinite alternate}
-.compo5.segui{animation:none}
-@keyframes fluttua5{0%{--mx:-.6;--my:-.4}50%{--mx:.5;--my:.3}100%{--mx:-.2;--my:.6}}
-.pezzo5{position:absolute;padding:0;border:0;background:transparent;cursor:zoom-in;transform:translate(calc(var(--mx) * var(--d) * 26px), calc(var(--my) * var(--d) * 20px)) rotate(var(--r));transition:transform .5s cubic-bezier(.2,.8,.2,1),filter .3s;filter:drop-shadow(0 8px 18px rgba(20,20,40,.12))}
-.pezzo5:hover{z-index:20;filter:drop-shadow(0 8px 18px rgba(20,20,40,.12)) brightness(1.05)}
-.pezzo5 img{display:block;width:100%;height:auto}
-.giro5{display:contents}
-.dup5{display:none}
-@keyframes scorri5{to{transform:translateX(-50%)}}
-.tel5{aspect-ratio:9/18.5;padding:8px;border-radius:26px;background:#161616;box-shadow:0 0 0 1px #333;z-index:10}
-.feed5{display:block;width:100%;height:100%;border-radius:19px;background:#F6F2EC url(a/759403cb5efd593f083bebb5c365f3d0.jpg) center 0/100% auto no-repeat;animation:scorriFeed5 36s ease-in-out infinite alternate}
-@keyframes scorriFeed5{to{background-position:center 100%}}
-
-@media (max-width: 760px){.pagina .scena5{height:auto !important;min-height:0;display:flex !important;flex-direction:column !important;align-items:stretch;overflow:visible !important;gap:2vh !important}.figura5{position:relative;right:-30vw;top:auto;height:auto;width:min(112vw, 56svh);align-self:flex-end}.pagina .scena5{margin-right:0 !important;overflow:hidden !important}.testo5{margin-top:-6vh}.testo5{position:relative;gap:2vh}.inc5{display:none !important}.frase5{font-size:13vw}.logo5{width:30vw}.compo5{height:min(78vw,52svh);width:calc(100% + 8vw);margin:0 -4vw;overflow:hidden;animation:none}.giro5{display:flex;gap:12px;height:100%;width:max-content;align-items:center;animation:scorri5 40s linear infinite}.giro5:active{animation-play-state:paused}.compo5 .pezzo5{position:relative;left:auto !important;top:auto !important;width:auto !important;height:86%;flex:none;transform:none;filter:none}.compo5 .pezzo5 img{height:100%;width:auto}.compo5 .tel5{height:100%;width:auto !important;aspect-ratio:9/18.5}.compo5 .dup5{display:block}}
+/* ---- Mind 2026: grana, sito e linee guida ---- */
+.eroeM{position:relative;margin:0 4vw 4vh;height:min(74svh,760px);background:#F6F2EC;color:#3E2A3D;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:manipulation}
+.eroeM canvas{display:block;width:100%;height:100%;min-height:0}
+.testoM{display:flex;flex-direction:column;justify-content:space-between;gap:28px;padding:clamp(24px,3.4vw,56px);font-family:Raleway,sans-serif}
+.logoM{display:block;width:clamp(110px,11vw,170px);height:auto}
+.fraseM{margin:0;font-weight:200;font-size:clamp(40px,5.4vw,92px);line-height:1;letter-spacing:-.02em}
+.fraseM i{font-weight:400}
+.aiutoM{margin:18px 0 0;font-size:13px;font-weight:300;letter-spacing:.03em;opacity:.8}
+.palcoM{position:relative;width:100%;height:min(70svh,640px);background:#2E2026;overflow:hidden}
+.palcoM canvas{position:absolute;inset:0;width:100%;height:100%}
+.schedeM{position:absolute;left:clamp(18px,2.4vw,36px);bottom:clamp(14px,2vw,28px);display:flex;gap:22px;font-family:Raleway,sans-serif}
+.schedeM button{background:none;border:0;padding:6px 0;font:inherit;font-size:14px;font-weight:300;color:#B4A9B8;border-bottom:1px solid transparent;transition:color .3s,border-color .3s}
+.schedeM button.on,.schedeM button:hover{color:#EEE6DA;border-bottom-color:#EEE6DA}
+.iconeM{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}
+.tavolaM{position:relative;background:#F6F2EC;aspect-ratio:1/1}
+.tavolaM canvas{position:absolute;inset:0;width:100%;height:100%}
+.nomeM{position:absolute;left:clamp(16px,2vw,28px);bottom:clamp(12px,1.6vw,24px);margin:0;font-family:Raleway,sans-serif;font-size:15px;font-weight:300;color:#3E2A3D}
+.nomeM i{font-weight:400}
+.grigliaM{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:rgba(var(--ln),.16);border:1px solid rgba(var(--ln),.16);aspect-ratio:1/1;align-self:start}
+.grigliaM button{display:flex;align-items:center;justify-content:center;padding:0;border:0;background:var(--sf);color:var(--tx);transition:background .3s,color .3s}
+.grigliaM svg{width:54%;height:54%;fill:currentColor}
+.grigliaM button:hover{color:#7D8466}
+.grigliaM button.on{background:#3E2A3D;color:#EEE6DA}
+.coloriM{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}
+.provaM{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:24px;aspect-ratio:1/1;padding:clamp(22px,3vw,48px);background:#F6F2EC;color:#3E2A3D;font-family:Raleway,sans-serif}
+.provaM p{margin:0}
+.provaM .grande{font-weight:200;font-size:clamp(38px,5vw,84px);line-height:1;letter-spacing:-.02em}
+.provaM .grande i{font-weight:400}
+.provaM .piccolo{font-size:13px;font-weight:300;letter-spacing:.03em}
+.tintaM{display:flex;flex-direction:column;aspect-ratio:1/1;outline:1px solid rgba(var(--ln),.16);outline-offset:-1px}
+.tintaM span{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 clamp(14px,1.6vw,24px);min-height:0;font-family:Raleway,sans-serif;font-size:13px;font-weight:300;letter-spacing:.03em;transition:flex-grow .5s cubic-bezier(.2,.8,.2,1)}
+.tintaM b{font-weight:400}
+.tintaM span:hover{flex-grow:30 !important}
+.primaM{position:relative;width:min(100%,520px,calc(84svh * .6664));aspect-ratio:933/1400;overflow:hidden;--p:50%;-webkit-user-select:none;user-select:none}
+.primaM img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.primaM .dopoM{clip-path:inset(0 0 0 var(--p))}
+.primaM .lineaM{position:absolute;top:0;bottom:0;left:var(--p);width:1px;background:#EEE6DA;pointer-events:none}
+.primaM .lineaM::after{content:"‹ ›";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:#EEE6DA;color:#3E2A3D;display:flex;align-items:center;justify-content:center;font-family:Raleway,sans-serif;font-size:15px}
+.primaM .etM{position:absolute;top:14px;padding:3px 9px;background:rgba(46,32,38,.55);color:#EEE6DA;font-family:Raleway,sans-serif;font-size:12px;font-weight:300;letter-spacing:.06em;pointer-events:none}
+.primaM .e1{left:14px}.primaM .e2{right:14px}
+.primaM input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}
+.vai7{display:inline-flex;align-items:center;gap:7px;text-decoration:none;margin-top:22px}
+.vai7 svg{width:11px;height:11px;transform:rotate(-45deg);transition:transform .3s;overflow:visible}
+.vai7 path{fill:none;stroke:currentColor;stroke-width:1.6}
+.vai7:hover svg{transform:rotate(0)}
+.webM{display:flex;justify-content:center;padding:2vh 4vw 4vh}
+.compoW{position:relative;width:min(100%,1240px);padding-bottom:7%}
+.compoW .browserM{width:84%}
+.compoW .telM{position:absolute;right:0;bottom:0;width:22%}
+.browserM{margin:0;background:#1B1B1B;border-radius:10px;overflow:hidden;box-shadow:0 18px 40px rgba(20,20,40,.16)}
+.barraB{display:flex;align-items:center;gap:6px;height:30px;padding:0 12px}
+.barraB i{width:9px;height:9px;border-radius:50%;background:#444}
+.barraB span{flex:1;margin-left:10px;max-width:340px;height:18px;border-radius:5px;background:#2C2C2C;color:#9A9A9A;font-size:10px;line-height:18px;padding:0 10px;overflow:hidden;white-space:nowrap}
+.telM{margin:0;padding:3.2%;border-radius:13% / 6.2%;background:#161616;box-shadow:0 0 0 1px #333,0 18px 40px rgba(20,20,40,.22)}
+.telM .schermoM{border-radius:10% / 4.7%}
+.schermoM{position:relative;overflow:hidden;background:#F6F2EC}
+.schermoM iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0;pointer-events:none;background:#F6F2EC}
+.schermoM.attivo iframe{pointer-events:auto}
+.provaW{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:transparent;cursor:pointer}
+.provaW span{position:absolute;left:50%;bottom:6%;transform:translateX(-50%);padding:6px 12px 5px;background:#3E2A3D;color:#EEE6DA;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;opacity:0;transition:opacity .3s}
+.provaW:hover span,.provaW:focus-visible span{opacity:1}
+.schermoM.attivo .provaW{display:none}
+.guidaW{width:min(100%,1100px)}
+.cartaM{position:relative;display:block;aspect-ratio:1100/712;transform-style:preserve-3d;transition:transform 1.2s cubic-bezier(.33,0,.15,1)}
+.facciaM{position:absolute;inset:0;display:block;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;container-type:inline-size;box-shadow:0 18px 40px -16px rgba(46,32,38,.45)}
+.facciaM.retroM{transform:rotateY(180deg)}
+.facciaM img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.facciaM .logoB{inset:auto;left:8%;bottom:24%;width:30%;height:auto}
+.facciaM .tlM{position:absolute;left:8%;bottom:13%;font-family:Raleway,sans-serif;font-size:2.2cqw;font-weight:300;letter-spacing:.2em;text-transform:uppercase;color:#EEE6DA}
+.retroM .tlM{left:auto;right:8%;text-align:right;line-height:1.8;color:#3E2A3D;letter-spacing:.12em;text-transform:none}
+@media (max-width: 760px){
+.eroeM{height:auto;grid-template-columns:1fr;margin:0 5vw 3vh}
+.eroeM canvas{order:-1;aspect-ratio:1/1;height:auto}
+.testoM{padding:6px 22px 24px;gap:18px}
+.fraseM{font-size:12vw}
+.palcoM{height:min(110vw,72svh)}
+.iconeM,.coloriM{grid-template-columns:1fr}
+.compoW{padding-bottom:0;display:flex;justify-content:center}
+.compoW .browserM{display:none}
+.compoW .telM{position:relative;width:min(72vw,300px)}
+.primaM{width:100%}
+}
+@media (hover: none), (pointer: coarse){.provaW{display:none}}
 .voce6{display:flex !important;justify-content:space-between;align-items:baseline;gap:24px}
 .kw6{flex:none;font-size:12px;font-weight:600;letter-spacing:.08em;line-height:1.3;text-transform:uppercase;color:rgba(var(--ln),.6);transition:color .25s;white-space:nowrap}
 .voce6:hover .kw6{color:#8C5CFF}
@@ -233,28 +294,52 @@ if(v>=1){c.classList.add('via');setTimeout(function(){c.remove()},700);return}re
   <div class="riga-titolo" style="display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 4fr); align-items: start; gap: 4vw; padding: 26px 4vw 20px">
     <h1 class="titolo" style="margin: 0; font-weight: 900; font-size: 3.2vw; line-height: .95; letter-spacing: -.035em; text-transform: uppercase">Mind</h1>
     <div>
-      <p style="margin: 0 0 10px; font-size: 15px; line-height: 1.5; color: var(--tx2)">Brand identity per Mind, centro estetico e olistico. Un progetto che traduce l'idea di benessere in un'identità visiva e in una serie di applicazioni coordinate.</p>
-      <p class="cornice" style="margin: 0; color: var(--acct)">Brand identity · Logo, fotografia, stampa, social</p>
+      <p style="margin: 0 0 10px; font-size: 15px; line-height: 1.5; color: var(--tx2)">Brand identity e sito web per Mind, centro estetico e olistico. Un'identità lenta e calma, nata da un'idea semplice: prima di tutto, respira.</p>
+      <p class="cornice" style="margin: 0; color: var(--acct)">Centro estetico e olistico · 2026 · Logo, linee guida e sito web</p>
       <button type="button" class="cornice scorri7" onClick="{{scorri}}">Approfondisci +</button>
     </div>
   </div>
 
-  <div class="area-vis scena5" style="flex: 1 1 auto; min-height: 0; margin: 0 4vw 4vh">
-    <div class="figura5" onMouseMove="{{muoviF}}" onMouseLeave="{{esciF}}" role="img" aria-label="Il pittogramma di Mind, una persona a braccia aperte, riempito dalle foto delle mani che massaggiano"><div class="dentro5"><img src="a/9c6d24336697a85957347d092c0af351.jpg" alt="" style="animation-delay: 0s"><img src="a/8443c2acd55ba2e047b269dc5c76ef88.jpg" alt="" style="animation-delay: 4s"><img src="a/b2c11e0f782fc7ffdd87ff5fe4621670.jpg" alt="" style="animation-delay: 8s"><img src="a/76e3c0395e0f938cdb0f3a9c702fe476.jpg" alt="" style="animation-delay: 12s"><img src="a/204c1484b4df8fb6d42852b146cbeaa4.jpg" alt="" style="animation-delay: 16s"><img src="a/8e9dc00817037655c2bfac0d477430fa.jpg" alt="" style="animation-delay: 20s"></div></div>
-    <div class="testo5">
-      <img class="logo5" src="a/77b5b9c6074ccb41326cc4454165ae7f.svg" alt="Mind">
-      <p class="frase5">Il corpo<br>ha <span>memoria</span></p>
+  <div class="area-vis eroeM" role="img" aria-label="Il pittogramma di Mind fatto di grani che respira: tieni premuto per inspirare, lascia per espirare">
+    <div class="testoM">
+      <img class="logoM" src="a/77b5b9c6074ccb41326cc4454165ae7f.svg" alt="Mind">
+      <div><p class="fraseM">Prima di tutto,<br><i>respira</i></p><p class="aiutoM">Tieni premuto per inspirare, lascia per espirare</p></div>
     </div>
+    <canvas class="granaH" aria-hidden="true"></canvas>
   </div>
   </section>
   <section class="blocco7 rivela" id="inizio7"><p class="et7">Il concetto</p><p class="tx7">La lettera «i» del logo prende la forma di una figura umana con le braccia aperte, che sembra abbracciare le lettere vicine. Un segno che richiama l'approccio di Mind, dove la cura del corpo si accompagna all'attenzione per il benessere della persona nella sua totalità.</p></section>
-  <section class="imm7 gira7wrap rivela"><button type="button" class="gira7" onClick="{{giraB}}" aria-label="Gira il biglietto da visita" aria-pressed="{{bGirato}}"><span class="carta7" style="transform: rotateY({{bRot}})"><img class="f7" src="a/2469009a7c0230e91c694275951687f2.jpg" alt="Fronte del biglietto da visita"><img class="r7" src="a/905cf3137bf1adb931f46c45bd128921.jpg" alt="Retro del biglietto da visita"></span></button><p class="cornice nota7">Clicca per girarlo</p></section>
-  <section class="blocco7 rivela"><p class="et7">Le applicazioni</p><p class="tx7">L'identità prende forma su diversi supporti: biglietti da visita con incisione a secco, contenuti per Instagram, poster, buoni regalo e carta dei trattamenti.</p></section>
-  <section class="vis7 rivela"><div class="compo5" onMouseMove="{{muoviC}}" onMouseLeave="{{esciC}}"><div class="giro5"><button type="button" class="pezzo5 inc5" onClick="{{z0}}" aria-label="Ingrandisci: Dettaglio dell'incisione a secco sulla carta prugna" style="left: 3%; top: 44%; width: 24%; --r: 3deg; --d: 0.15"><img src="a/16e206a798d521c3ad98f852f09ac140.jpg" alt=""></button><button type="button" class="pezzo5" onClick="{{z1}}" aria-label="Ingrandisci: Carta dei trattamenti" style="left: 2%; top: 0%; width: 20%; --r: -4deg; --d: 0.6"><img src="a/78cf009fb756323b370f02bfdf795eb5.jpg" alt=""></button><button type="button" class="pezzo5" onClick="{{z2}}" aria-label="Ingrandisci: Poster con fotografia" style="left: 21%; top: 8%; width: 19%; --r: 3deg; --d: 0.45"><img src="a/41c8e125bf59e31a7fd3310fcf114439.jpg" alt=""></button><button type="button" class="pezzo5" onClick="{{z3}}" aria-label="Ingrandisci: Poster Il corpo ha memoria" style="left: 64%; top: 0%; width: 19%; --r: 4deg; --d: 0.35"><img src="a/f5f8df95e77c74dffe307329384cc2db.jpg" alt=""></button><button type="button" class="pezzo5" onClick="{{z4}}" aria-label="Ingrandisci: Lettera su carta intestata" style="left: 83%; top: 18%; width: 16%; --r: -3deg; --d: 0.55"><img src="a/b28db34fb8a057e06a2a4be06bcb8728.jpg" alt=""></button><button type="button" class="pezzo5" onClick="{{z5}}" aria-label="Ingrandisci: Buono regalo" style="left: 0%; top: 74%; width: 32%; --r: -3deg; --d: 0.8"><img src="a/35a06b0d49bfc4feca01d480e3c7653d.jpg" alt=""></button><button type="button" class="pezzo5" onClick="{{z6}}" aria-label="Ingrandisci: Fronte del biglietto da visita" style="left: 31%; top: 72%; width: 24%; --r: -6deg; --d: 1"><img src="a/2469009a7c0230e91c694275951687f2.jpg" alt=""></button><button type="button" class="pezzo5" onClick="{{z7}}" aria-label="Ingrandisci: Retro del biglietto da visita" style="left: 60%; top: 62%; width: 24%; --r: 4deg; --d: 0.9"><img src="a/905cf3137bf1adb931f46c45bd128921.jpg" alt=""></button><button type="button" class="pezzo5 tel5" onClick="{{z8}}" aria-label="Ingrandisci: Feed Instagram di Mind" style="left: 41%; top: 5%; width: 21%; --r: 0deg; --d: 0.75"><span class="feed5"></span></button><button type="button" tabindex="-1" aria-hidden="true" class="pezzo5 dup5 inc5" onClick="{{z0}}" aria-label="Ingrandisci: Dettaglio dell'incisione a secco sulla carta prugna" style="left: 3%; top: 44%; width: 24%; --r: 3deg; --d: 0.15"><img src="a/16e206a798d521c3ad98f852f09ac140.jpg" alt=""></button><button type="button" tabindex="-1" aria-hidden="true" class="pezzo5 dup5" onClick="{{z1}}" aria-label="Ingrandisci: Carta dei trattamenti" style="left: 2%; top: 0%; width: 20%; --r: -4deg; --d: 0.6"><img src="a/78cf009fb756323b370f02bfdf795eb5.jpg" alt=""></button><button type="button" tabindex="-1" aria-hidden="true" class="pezzo5 dup5" onClick="{{z2}}" aria-label="Ingrandisci: Poster con fotografia" style="left: 21%; top: 8%; width: 19%; --r: 3deg; --d: 0.45"><img src="a/41c8e125bf59e31a7fd3310fcf114439.jpg" alt=""></button><button type="button" tabindex="-1" aria-hidden="true" class="pezzo5 dup5" onClick="{{z3}}" aria-label="Ingrandisci: Poster Il corpo ha memoria" style="left: 64%; top: 0%; width: 19%; --r: 4deg; --d: 0.35"><img src="a/f5f8df95e77c74dffe307329384cc2db.jpg" alt=""></button><button type="button" tabindex="-1" aria-hidden="true" class="pezzo5 dup5" onClick="{{z4}}" aria-label="Ingrandisci: Lettera su carta intestata" style="left: 83%; top: 18%; width: 16%; --r: -3deg; --d: 0.55"><img src="a/b28db34fb8a057e06a2a4be06bcb8728.jpg" alt=""></button><button type="button" tabindex="-1" aria-hidden="true" class="pezzo5 dup5" onClick="{{z5}}" aria-label="Ingrandisci: Buono regalo" style="left: 0%; top: 74%; width: 32%; --r: -3deg; --d: 0.8"><img src="a/35a06b0d49bfc4feca01d480e3c7653d.jpg" alt=""></button><button type="button" tabindex="-1" aria-hidden="true" class="pezzo5 dup5" onClick="{{z6}}" aria-label="Ingrandisci: Fronte del biglietto da visita" style="left: 31%; top: 72%; width: 24%; --r: -6deg; --d: 1"><img src="a/2469009a7c0230e91c694275951687f2.jpg" alt=""></button><button type="button" tabindex="-1" aria-hidden="true" class="pezzo5 dup5" onClick="{{z7}}" aria-label="Ingrandisci: Retro del biglietto da visita" style="left: 60%; top: 62%; width: 24%; --r: 4deg; --d: 0.9"><img src="a/905cf3137bf1adb931f46c45bd128921.jpg" alt=""></button><button type="button" tabindex="-1" aria-hidden="true" class="pezzo5 dup5 tel5" onClick="{{z8}}" aria-label="Ingrandisci: Feed Instagram di Mind" style="left: 41%; top: 5%; width: 21%; --r: 0deg; --d: 0.75"><span class="feed5"></span></button></div></div></section>
+  <section class="vis7 rivela"><div class="palcoM" role="img" aria-label="Il logo di Mind fatto di grani che diventa il pittogramma"><canvas class="granaL" aria-hidden="true"></canvas><div class="schedeM"><button type="button" class="{{lc0}}" onClick="{{vediLogo}}" aria-pressed="{{lp0}}">Il logo</button><button type="button" class="{{lc1}}" onClick="{{vediPicto}}" aria-pressed="{{lp1}}">Il pittogramma</button></div></div></section>
+  <section class="blocco7 rivela"><p class="et7">La grana e le icone</p><p class="tx7">Il pittogramma si scioglie in una polvere finissima di pallini, tono su tono: si raccoglie quando inspiri e si disperde quando espiri. Con la stessa grana prendono forma le sedici icone che ho disegnato a mano per i trattamenti.</p></section>
+  <section class="imm7 iconeM rivela">
+    <div class="tavolaM"><canvas class="granaI" aria-hidden="true"></canvas><p class="nomeM" aria-live="polite">{{icNome}}</p></div>
+    <div class="grigliaM" role="group" aria-label="Le sedici icone di Mind">
+      <sc-for list="{{icone}}" as="c" hint-placeholder-count="16"><button type="button" class="{{c.cls}}" onClick="{{c.scegli}}" aria-label="{{c.nome}}" aria-pressed="{{c.on}}" title="{{c.nome}}"><svg viewBox="{{c.v}}" aria-hidden="true"><path fill-rule="evenodd" d="{{c.d}}"/></svg></button></sc-for>
+    </div>
+  </section>
+  <section class="blocco7 rivela"><p class="et7">Colori e carattere</p><p class="tx7">Quattro colori, prugna, avorio, oliva e lavanda, usati con calma: molto chiaro, poco scuro, pochissimo colore. Un solo carattere, il Raleway, leggero nel tondo e con il corsivo come accento sulla seconda parte della frase.</p></section>
+  <section class="imm7 coloriM rivela">
+    <div class="provaM"><p class="grande">Abbraccia<br><i>il tuo equilibrio</i></p><p class="piccolo">Raleway · ExtraLight 200 · corsivo 400</p></div>
+    <div class="tintaM" role="list" aria-label="I colori di Mind e le loro proporzioni">
+      <span role="listitem" style="flex: 40 1 0; background: #F6F2EC; color: #3E2A3D"><b>Carta</b>#F6F2EC</span>
+      <span role="listitem" style="flex: 25 1 0; background: #EEE6DA; color: #3E2A3D"><b>Avorio</b>#EEE6DA</span>
+      <span role="listitem" style="flex: 20 1 0; background: #3E2A3D; color: #EEE6DA"><b>Prugna</b>#3E2A3D</span>
+      <span role="listitem" style="flex: 8 1 0; background: #7D8466; color: #F6F2EC"><b>Oliva</b>#7D8466</span>
+      <span role="listitem" style="flex: 7 1 0; background: #B4A9B8; color: #3E2A3D"><b>Lavanda</b>#B4A9B8</span>
+    </div>
+  </section>
+  <section class="blocco7 rivela"><p class="et7">La fotografia</p><p class="tx7">Gesti, mani, pelle e luce morbida. Ho ricolorato tutte le foto nello stesso tono prugna-seppia, desaturato e caldo, così sembrano scattate insieme.</p></section>
+  <section class="imm7 uno7 rivela"><div class="primaM"><img src="a/7275ebe52aba9a629eb7edd8bcb08197.jpg" alt="La foto originale, a colori" loading="lazy"><img class="dopoM" src="a/f9501a707fcce75b3ae9dc2981ae4f4b.jpg" alt="La stessa foto ricolorata nel tono di Mind" loading="lazy"><span class="etM e1">Originale</span><span class="etM e2">Mind</span><span class="lineaM" aria-hidden="true"></span><input class="cursoreM" type="range" min="0" max="100" value="50" aria-label="Confronta la foto originale con quella ricolorata"></div><p class="cornice nota7">Trascina per confrontare</p></section>
+  <section class="blocco7 rivela"><p class="et7">Il sito web</p><p class="tx7">Ho curato il web design del sito di Mind, costruito intorno al respiro. Si apre con il pittogramma in grana che si raccoglie e si disperde, poi presenta il listino dei trattamenti e il buono regalo da richiedere.</p><a class="cornice scorri7 vai7" href="https://emmasimoncelli.github.io/mind/" target="_blank" rel="noopener">Visita il sito <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M0.9 5 H8.3"/><path d="M5.1 1.7 L8.4 5 L5.1 8.3"/></svg></a></section>
+  <section class="webM rivela" aria-label="Il sito di Mind da computer e da telefono"><div class="compoW">
+    <figure class="browserM"><div class="barraB" aria-hidden="true"><i></i><i></i><i></i><span>emmasimoncelli.github.io/mind</span></div><div class="schermoM" data-w="1440" data-h="900"><iframe src="https://emmasimoncelli.github.io/mind/" title="Il sito di Mind da computer" loading="lazy" tabindex="-1"></iframe><button type="button" class="provaW"><span>Clicca per provarlo</span></button></div></figure>
+    <figure class="telM"><div class="schermoM" data-w="390" data-h="844"><iframe src="https://emmasimoncelli.github.io/mind/" title="Il sito di Mind da telefono" loading="lazy" tabindex="-1"></iframe><button type="button" class="provaW"><span>Clicca per provarlo</span></button></div></figure>
+  </div></section>
+  <section class="blocco7 rivela"><p class="et7">Le linee guida</p><p class="tx7">Ho raccolto le regole del brand in linee guida interattive: logo, pittogramma, colori, tipografia, grana, icone, fotografia e tono di voce, con i file pronti da scaricare.</p><a class="cornice scorri7 vai7" href="https://emmasimoncelli.github.io/mind-brand/" target="_blank" rel="noopener">Sfoglia le linee guida <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M0.9 5 H8.3"/><path d="M5.1 1.7 L8.4 5 L5.1 8.3"/></svg></a></section>
+  <section class="webM rivela" aria-label="Le linee guida del brand di Mind"><figure class="browserM guidaW"><div class="barraB" aria-hidden="true"><i></i><i></i><i></i><span>emmasimoncelli.github.io/mind-brand</span></div><div class="schermoM" data-w="1440" data-h="900" data-wm="390" data-hm="760"><iframe src="https://emmasimoncelli.github.io/mind-brand/" title="Le linee guida del brand di Mind" loading="lazy" tabindex="-1"></iframe><button type="button" class="provaW"><span>Clicca per provarle</span></button></div></figure></section>
+  <section class="blocco7 rivela"><p class="et7">Il biglietto da visita</p><p class="tx7">In stampa la grana lascia il posto alla carta: sul biglietto da visita il pittogramma è inciso a secco, prugna da un lato e avorio dall'altro.</p></section>
+  <section class="imm7 gira7wrap rivela"><button type="button" class="gira7" onClick="{{giraB}}" aria-label="Gira il biglietto da visita" aria-pressed="{{bGirato}}"><span class="cartaM" style="transform: rotateY({{bRot}})"><span class="facciaM"><img src="a/70d9bb5ab9f613fd3bc114a310731427.jpg" alt="Fronte del biglietto da visita: pittogramma inciso a secco su carta prugna"><img class="logoB" src="a/9ac2085cfe177e294169cef254c0397d.svg" alt=""><span class="tlM">Centro estetico e olistico</span></span><span class="facciaM retroM"><img src="a/bf77fa7d8a59183622ae0b72b73613df.jpg" alt="Retro del biglietto da visita: pittogramma in rilievo su carta avorio"><span class="tlM">333 444 5566<br>info@mind.it<br>instagram mind.centro</span></span></span></button><p class="cornice nota7">Clicca per girarlo</p></section>
   <a class="pross7" href="leave-the-spikes.html"><span class="cornice">Progetto successivo</span><span class="pt7">Leave the Spikes to the Punks <svg class="fr7" viewBox="0 0 10 10" aria-hidden="true"><path d="M0.9 5 H8.3"/><path d="M5.1 1.7 L8.4 5 L5.1 8.3"/></svg></span></a>
-  <div class="lb" role="dialog" aria-label="Manifesto ingrandito" aria-hidden="{{lbNascosto}}" onClick="{{chiudiLb}}" style="opacity: {{lbOp}}; pointer-events: {{lbPe}}">
-    <img src="{{lbSrc}}" alt="{{lbAlt}}" style="max-width: 100%; max-height: 100%; object-fit: contain; box-shadow: 0 10px 30px rgba(20,20,40,.12)">
-  </div>
 
   <div class="tendinaI" aria-hidden="{{nascostoI}}" onMouseMove="{{muoviI}}" style="transform: translateX({{txI}})">
     <div class="cornice" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 22px 4vw">
@@ -294,15 +379,18 @@ if(v>=1){c.classList.add('via');setTimeout(function(){c.remove()},700);return}re
 </template>
 <div id="dc-root"></div>
 <script src="dc.js"></script>
+<script src="grani.js"></script>
+<script src="mind-icone.js"></script>
 <script>
 class Component extends DCLogic {
   constructor(props) {
     super(props);
-    this.IDX = [{"t": "Let's stop trying to make all the edges smooth", "href": "tesi.html", "img": "a/41eb429e80ad1037dc968df8c4d6dbb5.jpg", "r": -5}, {"t": "Acito", "href": "acito.html", "img": "a/4b3e5bdb03fd2f516f1f5f3f1661aba5.webp", "over": "a/6d98620b7c21df77aa8bb46e87b521d6.webp", "r": -3}, {"t": "Mind", "href": "mind.html", "img": "a/518a2dbce15d2d160a2b57c03518ff21.jpg", "r": 4}, {"t": "Underground", "href": "underground.html", "img": "a/b0efeccf1ca7be128673dbc6a52c4bcf.jpg", "r": -7}, {"t": "Leave the Spikes to the Punks", "href": "leave-the-spikes.html", "img": "a/15c5c5709f289c5705246a340fa843d0.jpg", "r": 6}, {"t": "Edicola 518", "href": "edicola518.html", "img": "a/49c486526a3fd314a35a5c178951f9a0.webp", "r": 0, "gira": true}];
+    this.IDX = [{"t": "Let's stop trying to make all the edges smooth", "href": "tesi.html", "img": "a/41eb429e80ad1037dc968df8c4d6dbb5.jpg", "r": -5}, {"t": "Acito", "href": "acito.html", "img": "a/4b3e5bdb03fd2f516f1f5f3f1661aba5.webp", "over": "a/6d98620b7c21df77aa8bb46e87b521d6.webp", "r": -3}, {"t": "Mind", "href": "mind.html", "img": "a/c0cc9c2537d86ece0aa4817c6a155c65.jpg", "r": 4}, {"t": "Underground", "href": "underground.html", "img": "a/b0efeccf1ca7be128673dbc6a52c4bcf.jpg", "r": -7}, {"t": "Leave the Spikes to the Punks", "href": "leave-the-spikes.html", "img": "a/15c5c5709f289c5705246a340fa843d0.jpg", "r": 6}, {"t": "Edicola 518", "href": "edicola518.html", "img": "a/49c486526a3fd314a35a5c178951f9a0.webp", "r": 0, "gira": true}];
     var B = 'a/';
-    this.M = [["a/16e206a798d521c3ad98f852f09ac140.jpg", "Dettaglio dell'incisione a secco sulla carta prugna"], ["a/78cf009fb756323b370f02bfdf795eb5.jpg", "Carta dei trattamenti"], ["a/41c8e125bf59e31a7fd3310fcf114439.jpg", "Poster con fotografia"], ["a/f5f8df95e77c74dffe307329384cc2db.jpg", "Poster Il corpo ha memoria"], ["a/b28db34fb8a057e06a2a4be06bcb8728.jpg", "Lettera su carta intestata"], ["a/35a06b0d49bfc4feca01d480e3c7653d.jpg", "Buono regalo"], ["a/2469009a7c0230e91c694275951687f2.jpg", "Fronte del biglietto da visita"], ["a/905cf3137bf1adb931f46c45bd128921.jpg", "Retro del biglietto da visita"], ["a/759403cb5efd593f083bebb5c365f3d0.jpg", "Feed Instagram di Mind"]];
+    this.M = [];
+    this.IC = [["abbraccio", "abbraccio"], ["massaggio", "massaggio"], ["olistico", "olistico"], ["viso", "viso"], ["mani", "mani"], ["piedi", "piedi"], ["olio", "olio"], ["linfo", "linfo"], ["relax", "relax"], ["respiro", "respiro"], ["equilibrio", "equilibrio"], ["memoria", "memoria"], ["tempo", "tempo"], ["candela", "candela"], ["regalo", "regalo"], ["prenota", "prenota"]];
     this.F = [];
-    this.state = { sopra: '', dentro: false, mx: -100, my: -100, tx: 0, ty: 0, apertoC: false, apertoP: false, lb: -1, fi: 0, tm: 0, girato: false };
+    this.state = { sopra: '', dentro: false, mx: -100, my: -100, tx: 0, ty: 0, apertoC: false, apertoP: false, lb: -1, fi: 0, tm: 0, girato: false, ic: 0, lp: 'logo' };
   }
   posI(e) {
     if (!e || e.clientX === undefined) { return; }
@@ -312,7 +400,7 @@ class Component extends DCLogic {
   valsIndice() {
     var self = this, st = this.state, on = !!st.apertoI, h = st.hI === undefined ? -1 : st.hI, P = this.IDX, cur = h >= 0 ? P[h] : P[0];
     return {
-      indice: P.map(function (p, i) { return { titolo: p.t, kw: ({"tesi.html": "Editorial", "mind.html": "Brand identity", "edicola518.html": "Poster design & visuals", "acito.html": "Editorial", "leave-the-spikes.html": "Poster design & visuals", "underground.html": "Brand identity"})[p.href] || '', href: p.href, tab: on ? 0 : -1, tx: on ? '0px' : '120px', op: on ? 1 : 0, del: on ? (0.25 + i * 0.06).toFixed(2) + 's' : '0s', su: function (e) { self.posI(e); self.setState({ hI: i }); }, giu: function () { self.setState({ hI: -1 }); } }; }),
+      indice: P.map(function (p, i) { return { titolo: p.t, kw: ({"tesi.html": "Editorial", "mind.html": "Brand identity & web design", "edicola518.html": "Poster design & visuals", "acito.html": "Editorial", "leave-the-spikes.html": "Poster design & visuals", "underground.html": "Brand identity"})[p.href] || '', href: p.href, tab: on ? 0 : -1, tx: on ? '0px' : '120px', op: on ? 1 : 0, del: on ? (0.25 + i * 0.06).toFixed(2) + 's' : '0s', su: function (e) { self.posI(e); self.setState({ hI: i }); }, giu: function () { self.setState({ hI: -1 }); } }; }),
       txI: on ? '0%' : '100%', nascostoI: on ? 'false' : 'true',
       apriI: function () { self.setState({ apertoI: true, hI: -1 }); },
       chiudiI: function () { self.setState({ apertoI: false, hI: -1 }); },
@@ -333,6 +421,40 @@ class Component extends DCLogic {
     if (L && st.lb >= 0 && L.length > 1) { e.preventDefault(); this.setState({ lb: (st.lb + d + L.length) % L.length }); return; }
     if (st.apertoC || st.apertoI || st.lb >= 0) { return; }
   }
+  componentDidMount() {
+    var self = this, PK = MIND_PK.v.split(' ').map(Number), LG = MIND_LOGO.v.split(' ').map(Number), stretto = window.innerWidth < 761;
+    var vede = function (el, fn) { new IntersectionObserver(function (e) { fn(e[0].isIntersecting); }).observe(el); };
+    /* testata: il pittogramma in grana respira; tenendo premuto si raccoglie */
+    var eroe = document.querySelector('.eroeM'), cH = document.querySelector('.granaH');
+    if (eroe && cH) { Grani.campo(cH, { n: stretto ? 2600 : 4600, r: stretto ? 1.25 : 1.5, col: '#3E2A3D', col2: '#7D8466', mix: .2, breathe: true, amp: .55, fade: .55, hold: eroe }).forma(MIND_PK.d, PK, Grani.centro(.8)); }
+    /* il concetto: il logo di grani diventa il pittogramma, e ritorna */
+    var cL = document.querySelector('.granaL');
+    if (cL) {
+      var gL = Grani.campo(cL, { n: stretto ? 2200 : 3800, r: stretto ? 1.15 : 1.4, col: '#EEE6DA', col2: '#B4A9B8', mix: .25, fade: .4, mossa: 1 });
+      this._forma = function (k) { if (k === 'picto') { gL.forma(MIND_PK.d, PK, Grani.centro(.74, 0, -.03)); } else { gL.forma(MIND_LOGO.d, LG, Grani.centro(stretto ? .8 : .62, 0, -.04)); } };
+      this._forma('logo'); this._visL = false; vede(cL, function (v) { self._visL = v; });
+      setInterval(function () { if (!self._visL || self._fermoL) { return; } var k = self.state.lp === 'picto' ? 'logo' : 'picto'; self._forma(k); self.setState({ lp: k }); }, 4200);
+    }
+    /* le icone: la grana disegna l'icona scelta */
+    var cI = document.querySelector('.granaI');
+    if (cI) {
+      this._gI = Grani.campo(cI, { n: stretto ? 1500 : 2200, r: stretto ? 1.2 : 1.45, col: '#3E2A3D', col2: '#7D8466', mix: .2, fade: .45, mossa: .8 });
+      this._gI.icona(this.IC[0][0], Grani.centro(.62, 0, -.03)); this._visI = false; vede(cI, function (v) { self._visI = v; });
+      setInterval(function () { if (!self._visI || self._fermoI) { return; } self.scegliIcona((self.state.ic + 1) % self.IC.length); }, 2600);
+    }
+    /* la fotografia: prima e dopo */
+    var cur = document.querySelector('.cursoreM');
+    if (cur) { cur.addEventListener('input', function () { cur.parentNode.style.setProperty('--p', cur.value + '%'); }); }
+    /* sito e linee guida: le pagine vere, rimpicciolite dentro lo schermo */
+    var scala = function (s) { var f = s.querySelector('iframe'), m = window.innerWidth < 761 && s.getAttribute('data-wm'), w = +(m ? s.getAttribute('data-wm') : s.getAttribute('data-w')), h = +(m ? s.getAttribute('data-hm') : s.getAttribute('data-h')), k = s.clientWidth / w; s.style.aspectRatio = w + '/' + h; f.style.width = w + 'px'; f.style.height = h + 'px'; f.style.transform = 'scale(' + k + ')'; };
+    document.querySelectorAll('.schermoM').forEach(function (s) {
+      new ResizeObserver(function () { scala(s); }).observe(s); scala(s);
+      var b = s.querySelector('.provaW'), f = s.querySelector('iframe');
+      if (b) { b.addEventListener('click', function () { s.classList.add('attivo'); f.removeAttribute('tabindex'); try { f.focus(); } catch (e) {} }); }
+      s.addEventListener('mouseleave', function () { s.classList.remove('attivo'); f.setAttribute('tabindex', '-1'); });
+    });
+  }
+  scegliIcona(i) { this.setState({ ic: i }); if (this._gI) { this._gI.icona(this.IC[i][0], Grani.centro(.62, 0, -.03)); } }
   renderVals() {
     if (!window.__nav8) { window.__nav8 = true; var nav8 = function () { var P = document.getElementById('progetti'), C = document.getElementById('contatti'); if (!P || !C) { return; } var h = window.innerHeight, y = function (el) { return el.getBoundingClientRect(); }, rp = y(P), rc = y(C); var att = rc.top < h * 0.6 ? 'Contatti' : (rp.top < h * 0.6 && rp.bottom > h * 0.25 ? 'Progetti' : ''); document.querySelectorAll('.testata .btn-menu, .barra7 nav button, .barra7 nav a').forEach(function (b) { var t = (b.textContent || '').trim(); var on = t === att; b.classList.toggle('att8', on); if (on) { b.setAttribute('aria-current', 'true'); } else { b.removeAttribute('aria-current'); } }); }; window.addEventListener('scroll', nav8, { passive: true }); window.addEventListener('resize', nav8); setTimeout(nav8, 300); var tt8 = function () { var sc = document.documentElement.classList.contains('scuro'); document.querySelectorAll('.tema7').forEach(function (b) { var l = sc ? 'Passa al tema chiaro' : 'Passa al tema scuro'; b.setAttribute('aria-label', l); b.setAttribute('title', l); }); }; document.addEventListener('click', function (e) { if (e.target && e.target.closest && e.target.closest('.tema7')) { setTimeout(tt8, 0); } }); setTimeout(tt8, 0); }
     if (!window.__vai7) { window.__vai7 = true; document.addEventListener('click', function (e) { var a = e.target && e.target.closest ? e.target.closest('a[href*="#progetti"], a[href*="#contatti"]') : null; if (!a || e.metaKey || e.ctrlKey || e.shiftKey) { return; } var h = a.getAttribute('href'), i = h.indexOf('#'); try { sessionStorage.setItem('vai', h.slice(i + 1)); } catch (er) { return; } e.preventDefault(); location.href = h.slice(0, i); }, true); }
@@ -341,16 +463,17 @@ class Component extends DCLogic {
     if (!this._kb) { this._kb = true; var me = this; try { window.addEventListener('keydown', function (e) { me.tasti(e); }); } catch (x) {} }
     var self = this, st = this.state;
     return Object.assign(this.valsIndice(), {
-      z0: function () { self.setState({ lb: 0 }); }, z1: function () { self.setState({ lb: 1 }); }, z2: function () { self.setState({ lb: 2 }); }, z3: function () { self.setState({ lb: 3 }); }, z4: function () { self.setState({ lb: 4 }); }, z5: function () { self.setState({ lb: 5 }); }, z6: function () { self.setState({ lb: 6 }); }, z7: function () { self.setState({ lb: 7 }); }, z8: function () { self.setState({ lb: 8 }); },
+      icone: this.IC.map(function (c, i) { var j = ICONE[c[0]], on = i === st.ic; return { nome: c[1], v: j.v, d: j.d, cls: on ? 'on' : '', on: on ? 'true' : 'false', scegli: function () { self._fermoI = true; self.scegliIcona(i); } }; }),
+      icNome: this.IC[st.ic][1],
+      lc0: st.lp === 'logo' ? 'on' : '', lc1: st.lp === 'picto' ? 'on' : '', lp0: st.lp === 'logo' ? 'true' : 'false', lp1: st.lp === 'picto' ? 'true' : 'false',
+      vediLogo: function () { self._fermoL = true; if (self._forma) { self._forma('logo'); } self.setState({ lp: 'logo' }); },
+      vediPicto: function () { self._fermoL = true; if (self._forma) { self._forma('picto'); } self.setState({ lp: 'picto' }); },
       muoviF: function (e) { var el = e.currentTarget, r = el.getBoundingClientRect(); el.style.setProperty('--fx', ((e.clientX - r.left) / r.width * 2 - 1).toFixed(3)); el.style.setProperty('--fy', ((e.clientY - r.top) / r.height * 2 - 1).toFixed(3)); },
       esciF: function (e) { e.currentTarget.style.setProperty('--fx', 0); e.currentTarget.style.setProperty('--fy', 0); },
       muoviC: function (e) { var el = e.currentTarget, r = el.getBoundingClientRect(); el.classList.add('segui'); el.style.setProperty('--mx', ((e.clientX - r.left) / r.width * 2 - 1).toFixed(3)); el.style.setProperty('--my', ((e.clientY - r.top) / r.height * 2 - 1).toFixed(3)); },
       esciC: function (e) { e.currentTarget.classList.remove('segui'); },
       manifesti: this.M.map(function (m, i) { return { src: m[0], alt: m[1], apri: function () { self.setState({ lb: i }); } }; }),
       foto: this.F.map(function (f, i) { var on = i === st.fi; return { src: f[0], alt: f[1], op: on ? 1 : 0, opm: on ? 1 : 0.45, premuto: on ? 'true' : 'false', bordo: on ? '1px solid #B4A9B8' : 'none', scegli: function () { self.setState({ fi: i }); } }; }),
-      lbNascosto: st.lb >= 0 ? 'false' : 'true', lbOp: st.lb >= 0 ? 1 : 0, lbPe: st.lb >= 0 ? 'auto' : 'none',
-      lbSrc: st.lb >= 0 ? this.M[st.lb][0] : this.M[0][0], lbAlt: st.lb >= 0 ? this.M[st.lb][1] : '',
-      chiudiLb: function () { self.setState({ lb: -1 }); },
       txC: st.apertoC ? '0%' : '100%', nascostoC: st.apertoC ? 'false' : 'true', tabC: st.apertoC ? 0 : -1,
       apriC: function () { self.setState({ apertoC: true }); },
       chiudiC: function () { self.setState({ apertoC: false }); },

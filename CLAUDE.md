@@ -24,7 +24,7 @@ Online su GitHub Pages: https://emmasimoncelli.github.io/portfolio/ (repository 
 
 ## Fonti e diciture (da rispettare)
 - **Underground**: "Pub a San Marino" (MAI "cliente reale" né "amico"). Logo 2025, sito web 2026: riga info "Pub a San Marino · 2025–2026 · Logo e sito web". Emma ha fatto anche il web design del sito del pub: https://emmasimoncelli.github.io/underground/ (repository separato).
-- **Mind**: centro estetico e olistico, sempre "Mind" con la maiuscola, NON nominare la proprietaria.
+- **Mind**: centro estetico e olistico, sempre "Mind" con la maiuscola, NON nominare la proprietaria. Riga info "Centro estetico e olistico · 2026 · Logo, linee guida e sito web". Emma ha fatto anche il sito (https://emmasimoncelli.github.io/mind/) e le linee guida del brand (https://emmasimoncelli.github.io/mind-brand/); i file originali sono in `~/Desktop/Progetti/Centro Mind`.
 - **Acito** ed **Edicola 518**: progetti universitari con Marco Bruni e Riccardo Giordani, Laboratorio di comunicazione 3, UniRSM, A.A. 2024-2025, prof.ssa Lucia Roscini con Sara Guazzarini. Il temporary store di Edicola 518 c'è stato davvero (21 febbraio 2025).
 - **Leave the Spikes to the Punks**: workshop con Antonio Colomboni.
 
@@ -34,7 +34,9 @@ Online su GitHub Pages: https://emmasimoncelli.github.io/portfolio/ (repository 
 | `index.html` | About me: caricamento con stella, nastro di anteprime animate e trascinabili, foto, testo, indice progetti, catalogo CV (Work, Education, Software, Skills), contatti |
 | `underground.html` | Underground (brand identity & web design) |
 | `tesi.html` | Let's stop trying to make all the edges smooth (tesi, editorial) |
-| `mind.html` | Mind (brand identity) |
+| `mind.html` | Mind (brand identity & web design): pittogramma in grana che respira, logo che diventa pittogramma, 16 icone, colori, foto prima/dopo, sito e linee guida dal vivo dentro gli schermi, biglietto che si gira |
+| `grani.js` | Motore della grana di Mind (copiato dalle linee guida di Mind, con le animazioni sempre attive) e tracciati originali di logo e pittogramma. Usato da `mind.html` e dal nastro in `index.html` |
+| `mind-icone.js` | Le 16 icone di Mind con i tracciati originali di Emma (copia di `Centro Mind/Brand guidelines/icone.js`) |
 | `leave-the-spikes.html` | Leave the Spikes to the Punks (poster) |
 | `acito.html` | Acito (editorial) |
 | `edicola518.html` | Edicola 518 (poster design & visuals) |

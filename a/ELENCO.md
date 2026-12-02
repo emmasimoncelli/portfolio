@@ -12,7 +12,7 @@ I file in questa cartella hanno nomi in codice. Qui trovi da quale file original
 | a/41eb429e80ad1037dc968df8c4d6dbb5.jpg | tesi-indice.jpg | acito.html, edicola518.html, leave-the-spikes.html, mind.html, tesi.html, underground.html |
 | a/49c486526a3fd314a35a5c178951f9a0.webp | risorsa.webp | acito.html, edicola518.html, leave-the-spikes.html, mind.html, tesi.html, underground.html |
 | a/4b3e5bdb03fd2f516f1f5f3f1661aba5.webp | piatto2.webp | acito.html, edicola518.html, index.html, leave-the-spikes.html, mind.html, tesi.html, underground.html |
-| a/518a2dbce15d2d160a2b57c03518ff21.jpg | inc-q-small.jpg | acito.html, edicola518.html, index.html, leave-the-spikes.html, mind.html, tesi.html, underground.html |
+| a/518a2dbce15d2d160a2b57c03518ff21.jpg | inc-q-small.jpg | non più usato |
 | a/58dd2a7f7540fc15f2548c2c1d1017e7.jpg | b05.jpg | acito.html |
 | a/6d98620b7c21df77aa8bb46e87b521d6.webp | salsa.webp | acito.html, edicola518.html, index.html, leave-the-spikes.html, mind.html, tesi.html, underground.html |
 | a/8f98dc3defd3cea23b425beed1afd08f.ttf | Switzer-Variable.ttf | acito.html, edicola518.html, index.html, leave-the-spikes.html, mind.html, tesi.html, underground.html |
@@ -25,39 +25,39 @@ I file in questa cartella hanno nomi in codice. Qui trovi da quale file original
 | a/049d3b3f8ee38b3e8080c4e337113494.jpg | tesi55.jpg | index.html |
 | a/05331444ed488e06c5436ae344460503.jpg | tesi53.jpg | index.html |
 | a/1b8fe5e7b422e1afee2dd499269d9e40.jpg | tesi32.jpg | index.html |
-| a/204c1484b4df8fb6d42852b146cbeaa4.jpg | ph_schiena.jpg | index.html, mind.html |
+| a/204c1484b4df8fb6d42852b146cbeaa4.jpg | ph_schiena.jpg | non più usato |
 | a/2b5ec6e26e002a8e633afbd32012a396.jpg | tesi.jpg | index.html |
 | a/431cf67f583b14a0f12fcb3083db209d.jpg | edicola.jpg | index.html |
 | a/4c5f7ac33385e8266d197adc77fde838.webp | d0.webp | index.html |
 | a/654cdb1316fe39ddc808fddd991e851f.png | pictoG.png | index.html, underground.html |
 | a/6a8ab1431442937f5d598772b6562fea.webp | d2.webp | index.html |
 | a/77a0368c78c5f5f7cabe4ffed69d2d83.jpg | tesi58.jpg | index.html |
-| a/8443c2acd55ba2e047b269dc5c76ef88.jpg | ph_mani-calde.jpg | index.html, mind.html |
+| a/8443c2acd55ba2e047b269dc5c76ef88.jpg | ph_mani-calde.jpg | non più usato |
 | a/8b27e51bf04d4a3cce9bea8a27eac6bd.png | pictoU.png | index.html, underground.html |
 | a/8d35a772ad29937f8b6583e0a572fce3.jpg | leave.jpg | index.html |
 | a/97df318150967eca154a397eea145d04.jpg | acito.jpg | index.html |
-| a/9c6d24336697a85957347d092c0af351.jpg | ph_gamba.jpg | index.html, mind.html |
-| a/ace5aa989904e2ef6cdb4d3717bcd614.svg | e98b946c-Pittogramma-lavanda.svg | index.html, mind.html |
+| a/9c6d24336697a85957347d092c0af351.jpg | ph_gamba.jpg | non più usato |
+| a/ace5aa989904e2ef6cdb4d3717bcd614.svg | e98b946c-Pittogramma-lavanda.svg | index.html |
 | a/aec3be3996fefff822c6762716887986.png | foto-bn-q-fig.png | index.html |
 | a/b0ab911c53a9c7c663cf055135fc5dbd.jpg | tesi17.jpg | index.html |
-| a/b2c11e0f782fc7ffdd87ff5fe4621670.jpg | ph_olio.jpg | index.html, mind.html |
+| a/b2c11e0f782fc7ffdd87ff5fe4621670.jpg | ph_olio.jpg | non più usato |
 | a/b42e21bc211c87ed7e9afbe0a4af8819.webp | d1.webp | index.html |
 | a/baea4ca0239156cc5502e0f12d8f217a.jpg | foto-bn-q.jpg | index.html |
 | a/ce3e3fc5f90e6ca2f481e936c0675d85.jpg | underground.jpg | index.html |
 | a/d7349921036251f5b2af22ca539f39ac.jpg | tesi41.jpg | index.html |
 | a/f101fe4430c6cb61fde39e2f6e2571c8.jpg | poster.jpg | leave-the-spikes.html |
-| a/16e206a798d521c3ad98f852f09ac140.jpg | incisione.jpg | mind.html |
-| a/2469009a7c0230e91c694275951687f2.jpg | fronte.jpg | mind.html |
-| a/35a06b0d49bfc4feca01d480e3c7653d.jpg | buono.jpg | mind.html |
-| a/41c8e125bf59e31a7fd3310fcf114439.jpg | poster_foto.jpg | mind.html |
-| a/759403cb5efd593f083bebb5c365f3d0.jpg | r_feed.jpg | mind.html |
-| a/76e3c0395e0f938cdb0f3a9c702fe476.jpg | ph_polpaccio.jpg | mind.html |
+| a/16e206a798d521c3ad98f852f09ac140.jpg | incisione.jpg | non più usato |
+| a/2469009a7c0230e91c694275951687f2.jpg | fronte.jpg | non più usato |
+| a/35a06b0d49bfc4feca01d480e3c7653d.jpg | buono.jpg | non più usato |
+| a/41c8e125bf59e31a7fd3310fcf114439.jpg | poster_foto.jpg | non più usato |
+| a/759403cb5efd593f083bebb5c365f3d0.jpg | r_feed.jpg | non più usato |
+| a/76e3c0395e0f938cdb0f3a9c702fe476.jpg | ph_polpaccio.jpg | non più usato |
 | a/77b5b9c6074ccb41326cc4454165ae7f.svg | logo-prugna.svg | mind.html |
-| a/78cf009fb756323b370f02bfdf795eb5.jpg | menu.jpg | mind.html |
-| a/8e9dc00817037655c2bfac0d477430fa.jpg | ph_spalla.jpg | mind.html |
-| a/905cf3137bf1adb931f46c45bd128921.jpg | retro.jpg | mind.html |
-| a/b28db34fb8a057e06a2a4be06bcb8728.jpg | lettera.jpg | mind.html |
-| a/f5f8df95e77c74dffe307329384cc2db.jpg | poster_verde.jpg | mind.html |
+| a/78cf009fb756323b370f02bfdf795eb5.jpg | menu.jpg | non più usato |
+| a/8e9dc00817037655c2bfac0d477430fa.jpg | ph_spalla.jpg | non più usato |
+| a/905cf3137bf1adb931f46c45bd128921.jpg | retro.jpg | non più usato |
+| a/b28db34fb8a057e06a2a4be06bcb8728.jpg | lettera.jpg | non più usato |
+| a/f5f8df95e77c74dffe307329384cc2db.jpg | poster_verde.jpg | non più usato |
 | a/0484ea140937244ed90f4e438a8e40c3.jpg | DSC00365.jpg | tesi.html |
 | a/584146670e0b94444ef4a275a9242c8f.svg | sotto.svg | tesi.html |
 | a/60da513d7d53e0f686380aa3321bd8b4.jpg | DSC00403.jpg | tesi.html |
@@ -77,3 +77,9 @@ I file in questa cartella hanno nomi in codice. Qui trovi da quale file original
 | a/c8cc8fbcc4179df1345d3256bed1c59d.jpg | a_cont_dove.jpg | underground.html |
 | a/eeaee5dc4f14d809657179f757eef3a9.jpg | a_top_asporto.jpg | underground.html |
 | a/ffd40b079f611a99d98c99d26b9d69f7.jpg | a_bot_menu.jpg | underground.html |
+| a/70d9bb5ab9f613fd3bc114a310731427.jpg | incisione-prugna.jpg (Centro Mind/Brand guidelines/img) | mind.html |
+| a/bf77fa7d8a59183622ae0b72b73613df.jpg | rilievo-avorio.jpg (Centro Mind/Brand guidelines/img) | mind.html |
+| a/7275ebe52aba9a629eb7edd8bcb08197.jpg | spalla-originale.jpg (Centro Mind/Brand guidelines/img) | mind.html |
+| a/f9501a707fcce75b3ae9dc2981ae4f4b.jpg | spalla.jpg (Centro Mind/Brand guidelines/img) | mind.html |
+| a/c0cc9c2537d86ece0aa4817c6a155c65.jpg | pittogramma di Mind in grana, disegnato per l'indice | acito.html, edicola518.html, index.html, leave-the-spikes.html, mind.html, tesi.html, underground.html |
+| a/9ac2085cfe177e294169cef254c0397d.svg | mind-logo-avorio.svg (Centro Mind/Brand guidelines/scarica) | mind.html |
