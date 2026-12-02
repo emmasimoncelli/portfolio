@@ -147,11 +147,80 @@ html{scroll-behavior:smooth}
 @keyframes rivela7{from{opacity:0;transform:translateY(50px)}to{opacity:1;transform:none}}
 @supports (animation-timeline: view()){.rivela{animation:rivela7 linear both;animation-timeline:view();animation-range:entry 0% cover 22%}}
 @media (max-width: 760px){.eroe7{height:auto !important;min-height:0 !important;padding-bottom:3vh}.eroe7 .area-vis{height:auto !important;min-height:0 !important;flex:none !important;padding-bottom:0 !important}.eroe7 .nastro{height:min(44svh,360px) !important}.eroe7 .molla-box{height:min(28vh,200px) !important;margin:0 !important}.blocco7{padding:5vh 5vw 3vh}.tx7{font-size:19px}.imm7{padding:0 5vw;gap:12px;margin-bottom:12px}.due7,.tre7{grid-template-columns:1fr}.split7{grid-template-columns:1fr;padding:6vh 5vw;gap:28px}.split7 .legenda-row{flex-wrap:nowrap !important;gap:3px !important}.split7 .leg{font-size:7.5px !important;padding:5px 2px 4px !important;letter-spacing:0 !important}.vis7 .palco-picto{width:min(52vw,240px) !important}.giro5{animation-duration:38s !important}.vis7.neon7{padding-top:5vh}.vis7:has(.palco-picto){overflow:visible !important;padding:4vh 5vw 5vh}.pila7{aspect-ratio:1/1.15}.vis7{padding:2vh 5vw;overflow:hidden}.pross7{grid-template-columns:1fr;margin-top:10vh;padding:5vh 5vw 7vh}.pt7{font-size:9vw}.pross7 img{width:40vw}.logo7{width:48px;height:48px}}
-.scenaU{width:100%;height:100%;min-height:52vh;overflow:hidden;background:#050505}.scenaU video{display:block;width:100%;height:100%;object-fit:cover;object-position:center 45%}.scenaU .vM{display:none}.eroe7 .area-vis{padding-bottom:0 !important}
-@media (max-width: 760px){.scenaU{height:auto;min-height:0;aspect-ratio:774/900}.scenaU .vD{display:none}.scenaU .vM{display:block}}
 .vai7{display:inline-flex;align-items:center;gap:7px;text-decoration:none}.vai7 svg{width:11px;height:11px;transform:rotate(-45deg);transition:transform .3s;overflow:visible}.vai7 path{fill:none;stroke:currentColor;stroke-width:1.6}.vai7:hover svg{transform:rotate(0)}
-.tel8s{display:flex;justify-content:center;align-items:flex-start;gap:clamp(14px,2.4vw,40px);padding:3vh 4vw 10vh}.tel8{margin:0;flex:0 1 250px;min-width:0}.tel8:nth-child(even){margin-top:6vh}.cassa8{position:relative;aspect-ratio:390/870;border-radius:clamp(22px,2.8vw,40px);background:#111;padding:clamp(6px,.7vw,10px);box-shadow:0 0 0 1.5px #2c2c2c inset,0 26px 50px rgba(0,0,0,.28)}.sch8{position:relative;height:100%;border-radius:clamp(16px,2.1vw,30px);overflow:hidden;background:#050505;display:flex;flex-direction:column}.stato8{flex:none;height:5.5%;display:flex;align-items:center;justify-content:space-between;padding:0 9%;color:#fff;font-size:clamp(8px,.75vw,11px);font-weight:600}.stato8 i{width:30%;height:3.3%;border-radius:999px;background:#020202;position:absolute;left:35%;top:1.1%;z-index:3}.vista8{position:relative;flex:1 1 auto;overflow:hidden}.vista8 img{position:absolute;left:0;width:100%;display:block}.vid8{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}.vista8::after{content:"";position:absolute;left:0;right:0;bottom:7.6%;height:6.5%;z-index:1;pointer-events:none;background:linear-gradient(to top,rgba(150,18,24,.5),rgba(150,18,24,0))}.cont8{top:0;animation:scorri8 14s ease-in-out infinite}.su8{top:0;z-index:2}.giu8{bottom:0;z-index:2}@keyframes scorri8{0%,12%{transform:translateY(0)}45%,60%{transform:translateY(var(--y))}92%,100%{transform:translateY(0)}}.tel8 figcaption{margin-top:14px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;text-align:center}
-@media (max-width: 760px){.tel8s{justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;padding:2vh 5vw 8vh;gap:14px;scrollbar-width:none}.tel8s::-webkit-scrollbar{display:none}.tel8{flex:0 0 62vw;scroll-snap-align:center}.tel8:nth-child(even){margin-top:0}.stato8{font-size:9px}}
+.blocco7 .vai7{margin-top:22px}
+/* ---- Underground 2026: insegna al neon, ghiaccio, lettering, sito, locale ---- */
+.insegnaU,.ghiaccioU{position:relative;display:block;padding:0;border:0;border-radius:0;background:#050505;overflow:hidden;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none}
+.insegnaU{width:auto;margin:0 4vw 4vh}
+.eroe7 .insegnaU{flex:1 1 auto;min-height:0}
+.insegnaU svg{position:absolute;left:0;top:7%;width:100%;height:86%;overflow:visible}
+.spentoU path{fill:#170606;stroke:#2c0c0c;stroke-width:1.4}
+.luceU{filter:drop-shadow(0 0 1.5px #FFFFFF) drop-shadow(0 0 7px #C8141B) drop-shadow(0 0 22px rgba(200,20,27,.85))}
+.luceU path{fill:#FFE9E6}
+.insegnaU .pzU{opacity:0}
+.insegnaU.acceso .pzU{animation:accendi 1.3s var(--d) both}
+.insegnaU.acceso .ronzaU{animation:accendi 1.3s var(--d) both,ronzaU 7s 5s infinite}
+@keyframes ronzaU{0%,84%,100%{opacity:1}85%{opacity:.2}86%{opacity:1}88%{opacity:.4}89%{opacity:1}}
+.aloneU{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 46% 52% at 50% 48%,rgba(200,20,27,.30),rgba(94,12,12,.10) 55%,rgba(0,0,0,0) 80%);opacity:0;transition:opacity 1.6s 1s}
+.insegnaU:not(.acceso) .aloneU{transition:none}
+.insegnaU.acceso .aloneU{opacity:1}
+.aiutoU{position:absolute;left:clamp(16px,2vw,28px);bottom:clamp(12px,1.6vw,24px);margin:0;color:rgba(255,233,230,.5);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;transition:color .3s}
+@media (hover: hover){.insegnaU:hover .aiutoU,.ghiaccioU:hover .aiutoU{color:#FFE9E6}}
+.ghiaccioU{width:100%;height:min(70svh,640px)}
+.ghiaccioU svg{position:absolute;left:0;top:11%;width:100%;height:78%;overflow:visible}
+.ghiaccioU .aloneU{opacity:calc(.45 + var(--v,0) * .9);transition:none}
+.letteraU{position:relative;width:100%;height:min(56svh,520px);background:#050505;overflow:hidden}
+.letteraU svg{position:absolute;left:5%;top:14%;width:90%;height:66%;overflow:visible}
+.grigliaU{transition:opacity .6s}
+.letteraU .spentoU .lpU{fill:rgba(200,20,27,.3);stroke:#F0414A;stroke-width:1.1;transition:fill .6s,stroke .6s}
+.letteraU.neon .grigliaU{opacity:0}
+.letteraU.neon .spentoU .lpU{fill:#170606;stroke:#2c0c0c}
+.letteraU .luceU{opacity:0;transition:opacity .3s}
+.letteraU.neon .luceU{opacity:1}
+.letteraU.neon .lnU{animation:accendi 1.2s var(--d) both}
+.tremaU{animation:tremaU .7s}
+@keyframes tremaU{0%,100%{fill-opacity:1}15%{fill-opacity:.1}30%{fill-opacity:.9}45%{fill-opacity:.2}60%{fill-opacity:1}}
+.schedeU{position:absolute;left:clamp(16px,2vw,28px);bottom:clamp(12px,1.6vw,24px);display:flex;gap:22px}
+.schedeU button{background:none;border:0;padding:6px 0;font:inherit;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,233,230,.5);border-bottom:1px solid transparent;transition:color .3s,border-color .3s}
+.schedeU button.on{color:#FFE9E6;border-bottom-color:#FFE9E6}
+@media (hover: hover){.schedeU button:hover{color:#FFE9E6}}
+.webM{display:flex;justify-content:center;padding:2vh 4vw 4vh}
+.compoW{position:relative;width:min(100%,1240px);padding-bottom:7%}
+.compoW .browserM{width:84%}
+.compoW .telM{position:absolute;right:0;bottom:0;width:22%}
+.browserM{margin:0;background:#1B1B1B;border-radius:10px;overflow:hidden;box-shadow:0 18px 40px rgba(20,20,40,.16)}
+.barraB{display:flex;align-items:center;gap:6px;height:30px;padding:0 12px}
+.barraB i{width:9px;height:9px;border-radius:50%;background:#444}
+.barraB span{flex:1;margin-left:10px;max-width:340px;height:18px;border-radius:5px;background:#2C2C2C;color:#9A9A9A;font-size:10px;line-height:18px;padding:0 10px;overflow:hidden;white-space:nowrap}
+.telM{margin:0;padding:8px;border-radius:13% / 6.2%;background:#161616;box-shadow:0 0 0 1px #333,0 18px 40px rgba(20,20,40,.22)}
+.telM .schermoM{border-radius:10% / 4.7%}
+.schermoM{position:relative;overflow:hidden;background:#050505}
+.schermoM iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0;pointer-events:none;background:#050505}
+.schermoM.attivo iframe{pointer-events:auto}
+.provaW{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:transparent;cursor:pointer}
+.provaW span{position:absolute;left:50%;bottom:6%;transform:translateX(-50%);padding:6px 12px 5px;background:#C8141B;color:#FFFFFF;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;opacity:0;transition:opacity .3s}
+.provaW:hover span,.provaW:focus-visible span{opacity:1}
+.schermoM.attivo .provaW{display:none}
+.localeU{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1vw;padding:0 4vw;margin-bottom:2vw}
+.localeU button{display:block;padding:0;border:0;border-radius:0;background:#050505;overflow:hidden;aspect-ratio:3/4;-webkit-appearance:none;appearance:none}
+.localeU img{display:block;width:100%;height:100%;object-fit:cover;filter:brightness(.82);transition:filter .4s,transform .6s cubic-bezier(.2,.8,.2,1)}
+@media (hover: hover){.localeU button:hover img{filter:brightness(1.05);transform:scale(1.03)}}
+@media (max-width: 760px){
+.eroe7 .insegnaU{margin:0 5vw 3vh;height:min(118vw,72svh) !important;flex:none !important}
+.insegnaU svg{top:6%;height:80%}
+.ghiaccioU{height:min(100vw,64svh)}
+.ghiaccioU svg{top:14%;height:70%}
+.letteraU{height:78vw}
+.letteraU svg{left:6%;top:9%;width:88%;height:68%}
+.schedeU{gap:18px}
+.compoW{padding-bottom:0;display:flex;justify-content:center}
+.compoW .browserM{display:none}
+.compoW .telM{position:relative;width:min(72vw,300px)}
+.localeU{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding:0 5vw;scrollbar-width:none}
+.localeU::-webkit-scrollbar{display:none}
+.localeU button{flex:0 0 64vw;scroll-snap-align:center}
+}
+@media (hover: none), (pointer: coarse){.provaW{display:none}}
 
 .tema7{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;padding:0;border:0;background:none;color:inherit;cursor:pointer}
 .tema7 svg{width:18px;height:18px;overflow:visible}
@@ -235,23 +304,34 @@ if(v>=1){c.classList.add('via');setTimeout(function(){c.remove()},700);return}re
     </div>
   </div>
 
-  <div class="area-vis compari" style="position: relative; z-index: 1; flex: 1 1 auto; min-height: 0; padding: 0 0 4vh; overflow: hidden; animation-delay: 2.3s">
-    <div class="nastro">
-      <sc-for list="{{nastro}}" as="f" hint-placeholder-count="14">
-        <button type="button" class="foto-ug" onClick="{{f.apri}}" aria-label="{{f.alt}}"><img src="{{f.src}}" alt="" loading="lazy"></button>
-      </sc-for>
-    </div>
-  </div>
+  <button type="button" class="area-vis insegnaU" aria-label="L'insegna al neon di Underground: clicca per riaccenderla">
+    <span class="aloneU" aria-hidden="true"></span>
+    <svg class="spentoU" viewBox="150 110 780 1130" aria-hidden="true"></svg>
+    <svg class="luceU" viewBox="150 110 780 1130" aria-hidden="true"></svg>
+    <span class="aiutoU">Clicca per riaccendere</span>
+  </button>
   </section>
-  <section class="blocco7 rivela"><p class="et7">Il sito web</p><p class="tx7">Ho curato il web design del sito del locale. Dal sito si può sfogliare il menù, prenotare un tavolo e scoprire gli eventi in programma. Il nero e il rosso neon dell'identità diventano l'interfaccia e il pittogramma ritorna nelle icone.</p><a class="scorri7 vai7" href="https://emmasimoncelli.github.io/underground/" target="_blank" rel="noopener">Visita il sito <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M0.9 5 H8.3"/><path d="M5.1 1.7 L8.4 5 L5.1 8.3"/></svg></a></section>
-  <section class="tel8s rivela" aria-label="Il sito da telefono"><figure class="tel8"><div class="cassa8"><div class="sch8"><div class="stato8"><span>9:41</span><i></i></div><div class="vista8"><img class="cont8" src="a/626809773ce4a4c067a2d8f996152acf.jpg" style="animation-delay:-0s;--y:-31.99%" alt="Il sito di Underground da telefono: pagina Menù" loading="lazy"><img class="su8" src="a/0087ec18d44eb85d546d7d9274887552.jpg" alt=""><img class="giu8" src="a/ffd40b079f611a99d98c99d26b9d69f7.jpg" alt=""></div></div></div><figcaption>Menù</figcaption></figure><figure class="tel8"><div class="cassa8"><div class="sch8"><div class="stato8"><span>9:41</span><i></i></div><div class="vista8"><img class="cont8" src="a/393840b8e1d2089deac729eb8d153424.jpg" style="animation-delay:-3s;--y:-48.09%" alt="Il sito di Underground da telefono: pagina Ordina" loading="lazy"><img class="su8" src="a/eeaee5dc4f14d809657179f757eef3a9.jpg" alt=""><img class="giu8" src="a/bd0a7c842945757bf48bd4c454534be3.jpg" alt=""></div></div></div><figcaption>Ordina</figcaption></figure><figure class="tel8"><div class="cassa8"><div class="sch8"><div class="stato8"><span>9:41</span><i></i></div><div class="vista8"><video class="vid8" src="a/808b3863c3f98c503e5dfcb37c19ed12.mp4" poster="a/80bd4729c85e7747aa9be79b93b24d81.jpg" autoplay muted loop playsinline preload="auto" aria-label="Il sito di Underground da telefono: il gioco La miccia con la ruota che gira"></video><img class="giu8" src="a/537316717a6e40631f1d7fae0fe46062.jpg" alt=""></div></div></div><figcaption>Giochi</figcaption></figure><figure class="tel8"><div class="cassa8"><div class="sch8"><div class="stato8"><span>9:41</span><i></i></div><div class="vista8"><img class="cont8" src="a/c8cc8fbcc4179df1345d3256bed1c59d.jpg" style="animation-delay:-9s;--y:-15.09%" alt="Il sito di Underground da telefono: pagina Dove siamo" loading="lazy"><img class="su8" src="a/26e31c875d9cd8e3a667db9810c6831b.jpg" alt=""><img class="giu8" src="a/c302c236def1e8ff510ab342454aa85d.jpg" alt=""></div></div></div><figcaption>Dove siamo</figcaption></figure></section>
   <section class="blocco7 rivela" id="inizio7"><p class="et7">Il pittogramma</p><p class="tx7">Il simbolo nasce dall'unione delle iniziali U e G, reinterpretate attraverso due elementi legati al mondo del bar: la U richiama la forma di un bicchiere, mentre la G, ruotata, rappresenta un cubetto di ghiaccio.</p></section>
-  <section class="vis7 rivela"><div class="palco-picto" role="img" aria-label="Animazione del pittogramma: la G, il cubetto di ghiaccio, gira dentro la U, il bicchiere">
-        <img src="a/8b27e51bf04d4a3cce9bea8a27eac6bd.png" alt="">
-        <img class="p-gira" src="a/654cdb1316fe39ddc808fddd991e851f.png" alt="">
-      </div></section>
+  <section class="vis7 rivela"><button type="button" class="ghiaccioU" aria-label="Il pittogramma: la G, il cubetto di ghiaccio, gira dentro la U, il bicchiere. Clicca per farlo girare più forte">
+    <span class="aloneU" aria-hidden="true"></span>
+    <svg class="luceU" viewBox="250 140 580 580" aria-hidden="true"></svg>
+    <span class="aiutoU">Clicca per farlo girare</span>
+  </button></section>
   <section class="blocco7 rivela"><p class="et7">Il lettering</p><p class="tx7">Ho disegnato il lettering riprendendo le caratteristiche formali del pittogramma: forme squadrate, angoli netti e tratti spessi. In questo modo simbolo e logotipo condividono lo stesso linguaggio visivo.</p></section>
-  <section class="imm7 neon7 rivela"><img class="neon-img" src="a/3c24334d212df1503225b06a61743bd2.png" alt="Il lettering Underground in luce al neon"></section>
+  <section class="vis7 rivela"><div class="letteraU" role="img" aria-label="Il lettering Underground disegnato su una griglia di moduli quadrati, che si accende al neon">
+    <svg class="spentoU" viewBox="191.2 697.5 967.6 172.2" aria-hidden="true"></svg>
+    <svg class="luceU" viewBox="191.2 697.5 967.6 172.2" aria-hidden="true"></svg>
+    <div class="schedeU"><button type="button" class="{{lc0}}" onClick="{{vediGriglia}}" aria-pressed="{{lp0}}">La griglia</button><button type="button" class="{{lc1}}" onClick="{{vediNeon}}" aria-pressed="{{lp1}}">Il neon</button></div>
+  </div></section>
+  <section class="blocco7 rivela"><p class="et7">Il sito web</p><p class="tx7">Ho curato il web design del sito del locale. Dal sito si può sfogliare il menù, prenotare un tavolo e scoprire gli eventi in programma. Il nero e il rosso neon dell'identità diventano l'interfaccia e il pittogramma ritorna nelle icone.</p><a class="cornice scorri7 vai7" href="https://emmasimoncelli.github.io/underground/" target="_blank" rel="noopener">Visita il sito <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M0.9 5 H8.3"/><path d="M5.1 1.7 L8.4 5 L5.1 8.3"/></svg></a></section>
+  <section class="webM rivela" aria-label="Il sito di Underground da computer e da telefono"><div class="compoW">
+    <figure class="browserM"><div class="barraB" aria-hidden="true"><i></i><i></i><i></i><span>emmasimoncelli.github.io/underground</span></div><div class="schermoM" data-w="1440" data-h="900"><iframe src="https://emmasimoncelli.github.io/underground/it/" title="Il sito di Underground da computer" loading="lazy" tabindex="-1"></iframe><button type="button" class="provaW"><span>Clicca per provarlo</span></button></div></figure>
+    <figure class="telM"><div class="schermoM" data-w="390" data-h="844"><iframe src="https://emmasimoncelli.github.io/underground/it/" title="Il sito di Underground da telefono" loading="lazy" tabindex="-1"></iframe><button type="button" class="provaW"><span>Clicca per provarlo</span></button></div></figure>
+  </div></section>
+  <section class="blocco7 rivela"><p class="et7">Nel locale</p><p class="tx7">Il logo nel locale: sull'insegna all'ingresso, sopra le bottiglie del bancone e sulle magliette dello staff.</p></section>
+  <section class="localeU rivela" aria-label="Foto del locale">
+    <sc-for list="{{locale}}" as="f" hint-placeholder-count="5"><button type="button" onClick="{{f.apri}}" aria-label="{{f.alt}}"><img src="{{f.src}}" alt="" loading="lazy"></button></sc-for>
+  </section>
   <a class="pross7" href="tesi.html"><span class="cornice">Progetto successivo</span><span class="pt7">Let's stop trying to make all the edges smooth <svg class="fr7" viewBox="0 0 10 10" aria-hidden="true"><path d="M0.9 5 H8.3"/><path d="M5.1 1.7 L8.4 5 L5.1 8.3"/></svg></span></a>
   <div class="lb" role="dialog" aria-label="Foto ingrandita" aria-hidden="{{lbNascosto}}" onClick="{{chiudiLb}}" style="opacity: {{lbOp}}; pointer-events: {{lbPe}}">
     <img src="{{lbSrc}}" alt="{{lbAlt}}" style="max-width: 100%; max-height: 100%; object-fit: contain; box-shadow: 0 10px 30px rgba(20,20,40,.12)">
@@ -308,8 +388,105 @@ class Component extends DCLogic {
       [B + 'b0efeccf1ca7be128673dbc6a52c4bcf.jpg', 'Il pannello con la scritta Underground ripetuta'],
       [B + '354cfeaa0d1fbdc3750abfc72f55e059.jpg', 'Lo staff dietro al bancone con la maglietta Underground']
     ];
-    this.L = ['55dd3fcb857f120e113f2a34f29df38e.jpg', '728a5efe1e605dfac2759cccb9d1d141.jpg', '351b82239366915da75e1506e014df7c.jpg', 'fa6fe9a2be39b36ebd07288418b7ef3f.jpg', '2761474b3d0181a7a23c7f8c1f34ffe3.jpg', '8cb761378d82aeeeb5a162678b6041d3.jpg'];
-    this.state = { sopra: '', dentro: false, mx: -100, my: -100, apertoC: false, apertoP: false, lb: -1 };
+    /* tracciati originali del logo di Emma (Loghi/SVG): verticale per l'insegna, orizzontale per il lettering */
+    var P = function (s) { var n = s.trim().split(/\s+/), d = 'M' + n[0] + ' ' + n[1]; for (var i = 2; i < n.length; i += 2) { d += 'L' + n[i] + ' ' + n[i + 1]; } return d + 'Z'; };
+    this.UG = {
+      bicchiere: P('808.8 668.4 808.8 159.5 779.4 159.5 779.4 668.4 300 668.4 300 159.5 270.5 159.5 270.5 668.4 270.5 697.8 300 697.8 779.4 697.8 808.8 697.8 808.8 697.8 808.8 668.4 808.8 668.4'),
+      ghiaccio: P('334.9 434.4 518.9 618.4 518.9 618.4 539.7 639.2 539.7 639.2 539.7 639.2 560.5 618.4 560.5 618.4 744.5 434.4 723.7 413.6 723.7 413.6 643.9 333.8 643.9 333.8 633.4 323.4 527 429.7 547.9 450.6 633.4 365 702.9 434.4 539.7 597.5 376.5 434.4 560.5 250.4 539.7 229.6 334.9 434.4 334.9 434.4 334.9 434.4'),
+      verticale: [
+        P('378.3 980.4 378.3 819 360.4 819 360.4 962.5 324.5 962.5 288.7 962.5 288.7 819 270.7 819 270.7 980.4 324.5 980.4 378.3 980.4'),
+        P('432 980.4 485.8 980.4 485.8 819 467.9 819 467.9 962.5 450 962.5 450 819 396.2 819 396.2 980.4 414.1 980.4 414.1 837 432 837 432 980.4'),
+        'M593.8,819h-89.7v161.4h89.7V819ZM575.8,962.5h-53.7v-125.5h53.7V962.5Z',
+        'M701.6,962.5h-71.7v-53.8h71.7v-89.7h-89.6v161.4h89.6V962.5ZM629.9,837h53.8v53.7h-53.8V837Z',
+        'M809.3,819h-89.6v161.4h17.9v-89.7h17.9v89.7h17.9v-89.7h35.9V819ZM791.4,872.8h-53.8v-35.8h53.8V872.8Z',
+        P('199.2 1029.2 199.2 1190.5 217.2 1190.5 288.8 1190.5 288.8 1082.9 235.2 1082.9 235.2 1100.8 270.9 1100.8 270.9 1172.6 217.2 1172.6 217.1 1172.6 217.1 1047.1 217.2 1047.1 217.2 1047.1 288.9 1047.1 288.9 1029.2 217.2 1029.2 199.2 1029.2'),
+        'M306.9,1029.2v161.3h17.9v-89.7h17.9v89.7h18v-89.7h35.8v-71.7h-89.6ZM324.8,1047.1h53.8v35.8h-53.8V1047.1Z',
+        'M414.5,1190.5h125.5v-161.3h-125.5V1190.5ZM432.4,1047.1h89.6v125.5h-89.6V1047.1Z',
+        P('647.7 1172.6 611.8 1172.6 576 1172.6 576 1029.2 558 1029.2 558 1190.5 611.8 1190.5 665.6 1190.5 665.6 1029.2 647.7 1029.2 647.7 1172.6'),
+        P('755.2 1172.6 737.2 1172.6 737.2 1029.2 683.5 1029.2 683.5 1190.5 701.4 1190.5 701.4 1047.1 719.3 1047.1 719.3 1190.5 773.1 1190.5 773.1 1029.2 755.2 1029.2 755.2 1172.6'),
+        'M791.2,1029.2v161.3h89.6v-161.3H791.2ZM862.9,1172.6h-53.8v-125.5h53.8V1172.6Z'
+      ],
+      riga: [
+        P('283.9 830 257.4 830 230.9 830 230.9 724 217.7 724 217.7 843.2 257.4 843.2 297.1 843.2 297.1 724 283.9 724 283.9 830'),
+        P('363.3 830 350.1 830 350.1 724 310.4 724 310.4 843.2 323.6 843.2 323.6 737.3 336.9 737.3 336.9 843.2 376.6 843.2 376.6 724 363.3 724 363.3 830'),
+        'M390.1,843.2h66.2v-119.2h-66.2V843.2ZM403.4,737.3h39.7v92.7h-39.7V737.3Z',
+        'M469.8,843.2h66.2v-13.2h-53v-39.7h53v-66.3h-66.2V843.2ZM483,737.3h39.8v39.7h-39.8V737.3Z',
+        'M549.3,843.2h13.3v-66.2h13.2v66.2h13.3v-66.2h26.4v-53h-66.2V843.2ZM562.6,737.3h39.7v26.5h-39.7V737.3Z',
+        P('628.8 724 628.8 843.2 642.1 843.2 695 843.2 695 763.8 655.4 763.8 655.4 777 681.8 777 681.8 830 642.1 830 642 830 642 737.3 642.1 737.3 642.1 737.3 695 737.3 695 724 642.1 724 628.8 724'),
+        'M708.3,843.2h13.3v-66.2h13.2v66.2h13.3v-66.2h26.5v-53h-66.3V843.2ZM761.3,737.3v26.5h-39.7v-26.5H761.3Z',
+        'M787.8,843.2h92.7v-119.2h-92.7V843.2ZM801.1,737.3h66.2v92.7h-66.2V737.3Z',
+        P('960.1 830 933.6 830 907.1 830 907.1 724 893.9 724 893.9 843.2 933.6 843.2 973.3 843.2 973.3 724 960.1 724 960.1 830'),
+        P('1039.5 830 1026.3 830 1026.3 724 986.5 724 986.5 843.2 999.8 843.2 999.8 737.3 1013 737.3 1013 843.2 1052.8 843.2 1052.8 724 1039.5 724 1039.5 830'),
+        'M1066.1,724v119.2h66.2v-119.2H1066.1ZM1119.1,830h-39.7v-92.7h39.7V830Z'
+      ]
+    };
+    this.state = { sopra: '', dentro: false, mx: -100, my: -100, apertoC: false, apertoP: false, lb: -1, lm: 'griglia' };
+  }
+  componentDidMount() {
+    var self = this, UG = this.UG, NS = 'http://www.w3.org/2000/svg';
+    var crea = function (dove, d, cls) { var p = document.createElementNS(NS, 'path'); p.setAttribute('d', d); p.setAttribute('fill-rule', 'evenodd'); if (cls) { p.setAttribute('class', cls); } dove.appendChild(p); return p; };
+    var vede = function (el, fn) { new IntersectionObserver(function (e) { fn(e[0].isIntersecting); }).observe(el); };
+    /* l'insegna: si accende pezzo per pezzo, prima il bicchiere, poi il ghiaccio, poi le lettere */
+    var ins = document.querySelector('.insegnaU');
+    if (ins) {
+      var sp = ins.querySelector('.spentoU'), lu = ins.querySelector('.luceU');
+      [UG.bicchiere, UG.ghiaccio].concat(UG.verticale).forEach(function (d, i) {
+        crea(sp, d); var p = crea(lu, d, 'pzU' + (i === 8 ? ' ronzaU' : ''));
+        p.style.setProperty('--d', (i < 2 ? i * .6 : 1.3 + (i - 2) * .11).toFixed(2) + 's');
+      });
+      var accendi = function () { ins.classList.remove('acceso'); void ins.getBoundingClientRect(); ins.classList.add('acceso'); };
+      var parti = function () { var c = document.getElementById('carica'); if (c && !c.classList.contains('via')) { setTimeout(parti, 120); return; } setTimeout(accendi, 250); };
+      parti();
+      ins.addEventListener('click', accendi);
+    }
+    /* il pittogramma: il ghiaccio gira nel bicchiere; con un clic gira più forte e poi rallenta */
+    var gh = document.querySelector('.ghiaccioU');
+    if (gh) {
+      var sv = gh.querySelector('.luceU'); crea(sv, UG.bicchiere); var g = crea(sv, UG.ghiaccio);
+      var ang = 0, base = 45, vel = base, vis = false, va = false, t0 = 0;
+      var passo = function (ts) {
+        if (!vis) { va = false; return; }
+        var dt = t0 ? Math.min(.05, (ts - t0) / 1000) : 0; t0 = ts;
+        vel = base + (vel - base) * Math.exp(-dt * 1.1); ang = (ang + vel * dt) % 360;
+        g.setAttribute('transform', 'rotate(' + ang.toFixed(2) + ' 539.7 434.4)');
+        gh.style.setProperty('--v', Math.min(1, (vel - base) / 1400).toFixed(3));
+        requestAnimationFrame(passo);
+      };
+      vede(gh, function (v) { vis = v; if (v && !va) { va = true; t0 = 0; requestAnimationFrame(passo); } });
+      gh.addEventListener('click', function () { vel = Math.min(2600, vel + 900); });
+    }
+    /* il lettering: sulla griglia dei moduli, poi al neon; da telefono va su due righe */
+    var lt = document.querySelector('.letteraU');
+    if (lt) {
+      var so = lt.querySelector('.spentoU'), sn = lt.querySelector('.luceU');
+      var costruisci = function () {
+        var due = window.innerWidth < 761, vb = due ? '191.2 697.5 557 318' : '191.2 697.5 967.6 172.2';
+        so.setAttribute('viewBox', vb); sn.setAttribute('viewBox', vb); sn.innerHTML = '';
+        so.innerHTML = '<defs><pattern id="moduloU" patternUnits="userSpaceOnUse" x="217.7" y="724" width="13.25" height="13.25"><path d="M13.25 0V13.25H0" fill="none" stroke="rgba(255,233,230,.24)" stroke-width="' + (due ? 1 : .7) + '"/></pattern></defs><rect class="grigliaU" x="-1000" y="-500" width="4000" height="3000" fill="url(#moduloU)"/>';
+        UG.riga.forEach(function (d, i) {
+          var tr = due && i > 4 ? 'translate(-410.75 145.75)' : '';
+          var a = crea(so, d, 'lpU'), gr = document.createElementNS(NS, 'g'); gr.setAttribute('class', 'lnU'); sn.appendChild(gr);
+          var b = crea(gr, d, '');
+          if (tr) { a.setAttribute('transform', tr); gr.setAttribute('transform', tr); }
+          gr.style.setProperty('--d', (i * .08).toFixed(2) + 's');
+          b.addEventListener('mouseenter', function () { b.classList.remove('tremaU'); void b.getBoundingClientRect(); b.classList.add('tremaU'); });
+        });
+        lt._due = due;
+      };
+      costruisci();
+      window.addEventListener('resize', function () { if ((window.innerWidth < 761) !== lt._due) { costruisci(); } });
+      this._modo = function (m) { lt.classList.toggle('neon', m === 'neon'); self.setState({ lm: m }); };
+      this._visL = false; vede(lt, function (v) { self._visL = v; });
+      setInterval(function () { if (!self._visL || self._fermoL) { return; } self._modo(self.state.lm === 'neon' ? 'griglia' : 'neon'); }, 3800);
+    }
+    /* il sito: la pagina vera, rimpicciolita dentro lo schermo */
+    var scala = function (s) { var f = s.querySelector('iframe'), w = +s.getAttribute('data-w'), h = +s.getAttribute('data-h'), k = s.clientWidth / w; s.style.aspectRatio = w + '/' + h; f.style.width = w + 'px'; f.style.height = h + 'px'; f.style.transform = 'scale(' + k + ')'; };
+    document.querySelectorAll('.schermoM').forEach(function (s) {
+      new ResizeObserver(function () { scala(s); }).observe(s); scala(s);
+      var b = s.querySelector('.provaW'), f = s.querySelector('iframe');
+      if (b) { b.addEventListener('click', function () { s.classList.add('attivo'); f.removeAttribute('tabindex'); try { f.focus(); } catch (e) {} }); }
+      s.addEventListener('mouseleave', function () { s.classList.remove('attivo'); f.setAttribute('tabindex', '-1'); });
+    });
   }
   posI(e) {
     if (!e || e.clientX === undefined) { return; }
@@ -348,11 +525,11 @@ class Component extends DCLogic {
     if (!window.__barra7) { window.__barra7 = true; var ult = window.scrollY || 0; window.addEventListener('scroll', function () { var b = document.querySelector('.barra7'); if (!b) { return; } var y = window.scrollY || 0; if (y < 240) { b.classList.remove('su'); } else if (y < ult - 4) { b.classList.add('su'); } else if (y > ult + 4) { b.classList.remove('su'); } ult = y; }, { passive: true }); }
     if (!this._kb) { this._kb = true; var me = this; try { window.addEventListener('keydown', function (e) { me.tasti(e); }); } catch (x) {} }
     var self = this, st = this.state, F = this.F;
-    var lista = F.concat(F);
-    var nomiL = ['Pittogramma in negativo', 'Pittogramma in positivo', 'Logo orizzontale in negativo', 'Logo orizzontale in positivo', 'Logo su due righe in negativo', 'Logo su due righe in positivo'];
     return Object.assign(this.valsIndice(), {
-      nastro: lista.map(function (f, i) { var k = i % F.length; return { src: f[0], alt: f[1], apri: function () { self.setState({ lb: k }); } }; }),
-      loghi: this.L.map(function (id, i) { return { src: 'a/' + id, alt: nomiL[i] }; }),
+      locale: F.map(function (f, k) { return { src: f[0], alt: f[1], apri: function () { self.setState({ lb: k }); } }; }),
+      lc0: st.lm === 'griglia' ? 'on' : '', lc1: st.lm === 'neon' ? 'on' : '', lp0: st.lm === 'griglia' ? 'true' : 'false', lp1: st.lm === 'neon' ? 'true' : 'false',
+      vediGriglia: function () { self._fermoL = true; if (self._modo) { self._modo('griglia'); } },
+      vediNeon: function () { self._fermoL = true; if (self._modo) { self._modo('neon'); } },
       lbNascosto: st.lb >= 0 ? 'false' : 'true', lbOp: st.lb >= 0 ? 1 : 0, lbPe: st.lb >= 0 ? 'auto' : 'none',
       lbSrc: st.lb >= 0 ? F[st.lb][0] : F[0][0], lbAlt: st.lb >= 0 ? F[st.lb][1] : '',
       chiudiLb: function () { self.setState({ lb: -1 }); },

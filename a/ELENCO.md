@@ -29,11 +29,11 @@ I file in questa cartella hanno nomi in codice. Qui trovi da quale file original
 | a/2b5ec6e26e002a8e633afbd32012a396.jpg | tesi.jpg | index.html |
 | a/431cf67f583b14a0f12fcb3083db209d.jpg | edicola.jpg | index.html |
 | a/4c5f7ac33385e8266d197adc77fde838.webp | d0.webp | index.html |
-| a/654cdb1316fe39ddc808fddd991e851f.png | pictoG.png | index.html, underground.html |
+| a/654cdb1316fe39ddc808fddd991e851f.png | pictoG.png | index.html |
 | a/6a8ab1431442937f5d598772b6562fea.webp | d2.webp | index.html |
 | a/77a0368c78c5f5f7cabe4ffed69d2d83.jpg | tesi58.jpg | index.html |
 | a/8443c2acd55ba2e047b269dc5c76ef88.jpg | ph_mani-calde.jpg | non più usato |
-| a/8b27e51bf04d4a3cce9bea8a27eac6bd.png | pictoU.png | index.html, underground.html |
+| a/8b27e51bf04d4a3cce9bea8a27eac6bd.png | pictoU.png | index.html |
 | a/8d35a772ad29937f8b6583e0a572fce3.jpg | leave.jpg | index.html |
 | a/97df318150967eca154a397eea145d04.jpg | acito.jpg | index.html |
 | a/9c6d24336697a85957347d092c0af351.jpg | ph_gamba.jpg | non più usato |
@@ -64,19 +64,19 @@ I file in questa cartella hanno nomi in codice. Qui trovi da quale file original
 | a/7e61b34814271c4088bf4ec943d80ecc.svg | sopra.svg | tesi.html |
 | a/c7485644ca024f5bb962659bba30839d.jpg | DSC00325.jpg | tesi.html |
 | a/f8cb04513fbf4ca9b54d67489fbd5773.jpg | DSC00341.jpg | tesi.html |
-| a/0087ec18d44eb85d546d7d9274887552.jpg | a_top_menu.jpg | underground.html |
-| a/26e31c875d9cd8e3a667db9810c6831b.jpg | a_top_dove.jpg | underground.html |
-| a/393840b8e1d2089deac729eb8d153424.jpg | a_cont_asporto.jpg | underground.html |
-| a/3c24334d212df1503225b06a61743bd2.png | neon1.png | underground.html |
-| a/537316717a6e40631f1d7fae0fe46062.jpg | a_bot_giochi.jpg | underground.html |
-| a/626809773ce4a4c067a2d8f996152acf.jpg | a_cont_menu2.jpg | underground.html |
-| a/808b3863c3f98c503e5dfcb37c19ed12.mp4 | giochi.mp4 | underground.html |
-| a/80bd4729c85e7747aa9be79b93b24d81.jpg | giochi_poster.jpg | underground.html |
-| a/bd0a7c842945757bf48bd4c454534be3.jpg | a_bot_asporto.jpg | underground.html |
-| a/c302c236def1e8ff510ab342454aa85d.jpg | a_bot_dove.jpg | underground.html |
-| a/c8cc8fbcc4179df1345d3256bed1c59d.jpg | a_cont_dove.jpg | underground.html |
-| a/eeaee5dc4f14d809657179f757eef3a9.jpg | a_top_asporto.jpg | underground.html |
-| a/ffd40b079f611a99d98c99d26b9d69f7.jpg | a_bot_menu.jpg | underground.html |
+| a/0087ec18d44eb85d546d7d9274887552.jpg | a_top_menu.jpg | non più usato |
+| a/26e31c875d9cd8e3a667db9810c6831b.jpg | a_top_dove.jpg | non più usato |
+| a/393840b8e1d2089deac729eb8d153424.jpg | a_cont_asporto.jpg | non più usato |
+| a/3c24334d212df1503225b06a61743bd2.png | neon1.png | non più usato |
+| a/537316717a6e40631f1d7fae0fe46062.jpg | a_bot_giochi.jpg | non più usato |
+| a/626809773ce4a4c067a2d8f996152acf.jpg | a_cont_menu2.jpg | non più usato |
+| a/808b3863c3f98c503e5dfcb37c19ed12.mp4 | giochi.mp4 | non più usato |
+| a/80bd4729c85e7747aa9be79b93b24d81.jpg | giochi_poster.jpg | non più usato |
+| a/bd0a7c842945757bf48bd4c454534be3.jpg | a_bot_asporto.jpg | non più usato |
+| a/c302c236def1e8ff510ab342454aa85d.jpg | a_bot_dove.jpg | non più usato |
+| a/c8cc8fbcc4179df1345d3256bed1c59d.jpg | a_cont_dove.jpg | non più usato |
+| a/eeaee5dc4f14d809657179f757eef3a9.jpg | a_top_asporto.jpg | non più usato |
+| a/ffd40b079f611a99d98c99d26b9d69f7.jpg | a_bot_menu.jpg | non più usato |
 | a/70d9bb5ab9f613fd3bc114a310731427.jpg | incisione-prugna.jpg (Centro Mind/Brand guidelines/img) | mind.html |
 | a/bf77fa7d8a59183622ae0b72b73613df.jpg | rilievo-avorio.jpg (Centro Mind/Brand guidelines/img) | mind.html |
 | a/7275ebe52aba9a629eb7edd8bcb08197.jpg | spalla-originale.jpg (Centro Mind/Brand guidelines/img) | mind.html |

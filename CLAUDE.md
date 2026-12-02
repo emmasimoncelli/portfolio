@@ -32,7 +32,7 @@ Online su GitHub Pages: https://emmasimoncelli.github.io/portfolio/ (repository 
 | File | Cosa contiene |
 |---|---|
 | `index.html` | About me: caricamento con stella, nastro di anteprime animate e trascinabili, foto, testo, indice progetti, catalogo CV (Work, Education, Software, Skills), contatti |
-| `underground.html` | Underground (brand identity & web design) |
+| `underground.html` | Underground (brand identity & web design): insegna al neon che si accende pezzo per pezzo (clic = si riaccende), pittogramma col ghiaccio che gira nel bicchiere (clic = gira più forte), lettering tra griglia dei moduli e neon, sito vero dentro computer e telefono, foto "Nel locale". Tracciati originali del logo (Loghi/SVG) nella classe JavaScript |
 | `tesi.html` | Let's stop trying to make all the edges smooth (tesi, editorial) |
 | `mind.html` | Mind (brand identity & web design): pittogramma in grana che respira, logo che diventa pittogramma, 16 icone, colori, foto prima/dopo, sito e linee guida dal vivo dentro gli schermi, biglietto che si gira |
 | `grani.js` | Motore della grana di Mind (copiato dalle linee guida di Mind, con le animazioni sempre attive) e tracciati originali di logo e pittogramma. Usato da `mind.html` e dal nastro in `index.html` |
