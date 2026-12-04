@@ -127,6 +127,19 @@ a{color:var(--tx)}a:hover{color:#B4A9B8}
 .provaW span{position:absolute;left:50%;bottom:6%;transform:translateX(-50%);padding:6px 12px 5px;background:#3E2A3D;color:#EEE6DA;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;opacity:0;transition:opacity .3s}
 .provaW:hover span,.provaW:focus-visible span{opacity:1}
 .schermoM.attivo .provaW{display:none}
+.sfogliaM{position:relative;display:block;width:100%;height:min(76svh,720px);background:#EEE6DA;overflow:hidden;text-decoration:none;color:#3E2A3D;-webkit-tap-highlight-color:transparent}
+.mazzoM{position:absolute;left:50%;top:44%;width:min(64%,calc(58svh * 1.6),860px);aspect-ratio:1440/900;transform:translate(-50%,-50%)}
+.paginaM{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;box-shadow:0 18px 40px -14px rgba(46,32,38,.45);transform:translate(calc(var(--p,0) * 2.4%),calc(var(--p,0) * -3.2%)) scale(calc(1 - var(--p,0) * .05));opacity:calc(1 - var(--p,0) * .22);z-index:calc(20 - var(--p,0));transition:transform 1s cubic-bezier(.3,.7,.2,1),opacity 1s}
+.paginaM.lontanaM{opacity:0}
+.paginaM.esceM{z-index:30;animation:esceM 1.1s cubic-bezier(.55,0,.3,1) forwards}
+@keyframes esceM{0%{transform:none;opacity:1}100%{transform:translate(-78%,14%) rotate(-9deg);opacity:0}}
+.capM{position:absolute;left:clamp(18px,2.4vw,36px);bottom:clamp(16px,2.2vw,30px);display:flex;align-items:baseline;gap:12px;font-family:Raleway,sans-serif;font-size:15px;font-weight:300}
+.capM b{font-weight:400;font-size:12px;letter-spacing:.08em;opacity:.7}
+.ctaM{position:absolute;right:clamp(18px,2.4vw,36px);bottom:clamp(14px,2vw,26px);display:inline-flex;align-items:center;gap:10px;padding:11px 18px 10px;background:#3E2A3D;color:#EEE6DA;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;transition:background .3s}
+.ctaM svg{width:11px;height:11px;transform:rotate(-45deg);overflow:visible;transition:transform .3s}
+.ctaM path{fill:none;stroke:currentColor;stroke-width:1.6}
+@media (hover: hover){.sfogliaM:hover .ctaM{background:#7D8466}.sfogliaM:hover .ctaM svg{transform:rotate(0)}}
+@media (max-width: 760px){.sfogliaM{height:auto;aspect-ratio:auto;padding:9vw 0 0}.mazzoM{position:relative;left:auto;top:auto;display:block;width:80%;margin:0 auto 0 7%;transform:none}.capM{position:static;padding:7vw 5vw 0}.ctaM{position:static;display:flex;justify-content:center;margin:14px 5vw 5vw}}
 .guidaW{width:min(100%,1100px)}
 .cartaM{position:relative;display:block;aspect-ratio:1100/712;transform-style:preserve-3d;transition:transform 1.2s cubic-bezier(.33,0,.15,1)}
 .facciaM{position:absolute;inset:0;display:block;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;container-type:inline-size;box-shadow:0 18px 40px -16px rgba(46,32,38,.45)}
@@ -333,7 +346,11 @@ if(v>=1){c.classList.add('via');setTimeout(function(){c.remove()},700);return}re
     <figure class="telM"><div class="schermoM" data-w="390" data-h="844"><iframe src="https://emmasimoncelli.github.io/mind/" title="Il sito di Mind da telefono" loading="lazy" tabindex="-1"></iframe><button type="button" class="provaW"><span>Clicca per provarlo</span></button></div></figure>
   </div></section>
   <section class="blocco7 rivela"><p class="et7">Le linee guida</p><p class="tx7">Ho raccolto le regole del brand in linee guida interattive: logo, pittogramma, colori, tipografia, grana, icone, fotografia e tono di voce.</p><a class="cornice scorri7 vai7" href="https://emmasimoncelli.github.io/mind-brand/" target="_blank" rel="noopener">Sfoglia le linee guida <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M0.9 5 H8.3"/><path d="M5.1 1.7 L8.4 5 L5.1 8.3"/></svg></a></section>
-  <section class="webM rivela" aria-label="Le linee guida del brand di Mind"><figure class="browserM guidaW"><div class="barraB" aria-hidden="true"><i></i><i></i><i></i><span>emmasimoncelli.github.io/mind-brand</span></div><div class="schermoM" data-w="1440" data-h="900" data-wm="390" data-hm="760"><iframe src="https://emmasimoncelli.github.io/mind-brand/" title="Le linee guida del brand di Mind" loading="lazy" tabindex="-1"></iframe><button type="button" class="provaW"><span>Clicca per provarle</span></button></div></figure></section>
+  <section class="vis7 rivela"><a class="sfogliaM" href="https://emmasimoncelli.github.io/mind-brand/" target="_blank" rel="noopener" aria-label="Apri le linee guida di Mind in una nuova scheda">
+    <span class="mazzoM" aria-hidden="true"><sc-for list="{{pagine}}" as="g" hint-placeholder-count="11"><img class="paginaM" src="{{g.src}}" alt="" data-k="{{g.k}}" loading="lazy"></sc-for></span>
+    <span class="capM" aria-live="polite"><b>{{gNum}}</b>{{gNome}}</span>
+    <span class="ctaM">Apri le linee guida <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M0.9 5 H8.3"/><path d="M5.1 1.7 L8.4 5 L5.1 8.3"/></svg></span>
+  </a></section>
   <section class="blocco7 rivela"><p class="et7">Il biglietto da visita</p><p class="tx7">In stampa la grana lascia il posto alla carta: sul biglietto da visita il pittogramma è inciso a secco, prugna da un lato e avorio dall'altro.</p></section>
   <section class="imm7 gira7wrap rivela"><button type="button" class="gira7" onClick="{{giraB}}" aria-label="Gira il biglietto da visita" aria-pressed="{{bGirato}}"><span class="cartaM" style="transform: rotateY({{bRot}})"><span class="facciaM"><img src="a/70d9bb5ab9f613fd3bc114a310731427.jpg" alt="Fronte del biglietto da visita: pittogramma inciso a secco su carta prugna"><img class="logoB" src="a/9ac2085cfe177e294169cef254c0397d.svg" alt=""><span class="tlM">Centro estetico e olistico</span></span><span class="facciaM retroM"><img src="a/bf77fa7d8a59183622ae0b72b73613df.jpg" alt="Retro del biglietto da visita: pittogramma in rilievo su carta avorio"><span class="tlM">333 444 5566<br>info@mind.it<br>instagram mind.centro</span></span></span></button><p class="cornice nota7">Clicca per girarlo</p></section>
   <a class="pross7" href="leave-the-spikes.html"><span class="cornice">Progetto successivo</span><span class="pt7">Leave the Spikes to the Punks <svg class="fr7" viewBox="0 0 10 10" aria-hidden="true"><path d="M0.9 5 H8.3"/><path d="M5.1 1.7 L8.4 5 L5.1 8.3"/></svg></span></a>
@@ -387,7 +404,8 @@ class Component extends DCLogic {
     this.M = [];
     this.IC = [["abbraccio", "abbraccio"], ["massaggio", "massaggio"], ["olistico", "olistico"], ["viso", "viso"], ["mani", "mani"], ["piedi", "piedi"], ["olio", "olio"], ["linfo", "linfo"], ["relax", "relax"], ["respiro", "respiro"], ["equilibrio", "equilibrio"], ["memoria", "memoria"], ["tempo", "tempo"], ["candela", "candela"], ["regalo", "regalo"], ["prenota", "prenota"]];
     this.F = [];
-    this.state = { sopra: '', dentro: false, mx: -100, my: -100, tx: 0, ty: 0, apertoC: false, apertoP: false, lb: -1, fi: 0, tm: 0, girato: false, ic: 0, lp: 'logo' };
+    this.PG = [["a/40df932046a74998aeb52a844bfe89f0.jpg", "Copertina"], ["a/81e7442866e5822c4d98ed57f9d81e4c.jpg", "Il logo"], ["a/44ed84dfa96645a882c9aac59c60dde7.jpg", "Il pittogramma"], ["a/b81f98749ecb93a7f628e8aaecfbcd98.jpg", "I colori"], ["a/9c277dad7d0c374b5a4afd70c08f21e2.jpg", "La tipografia"], ["a/ffebea8206311bdf4009179d10b33e98.jpg", "La grana"], ["a/9a5bf0f5b491af8ddf95d4493adcea12.jpg", "Le icone"], ["a/051c4da30262218efc613599e45dbd5f.jpg", "La fotografia"], ["a/d9593d1acfbc28ffbc069404042d17f0.jpg", "Il tono di voce"], ["a/f96f6d32f645eefe9d30d156dbdb707d.jpg", "Le applicazioni"], ["a/00fa671925b5ab4dea87dbbc6b51cb9d.jpg", "Il feed"]];
+    this.state = { sopra: '', dentro: false, mx: -100, my: -100, tx: 0, ty: 0, apertoC: false, apertoP: false, lb: -1, fi: 0, tm: 0, girato: false, ic: 0, lp: 'logo', pg: 0 };
   }
   posI(e) {
     if (!e || e.clientX === undefined) { return; }
@@ -442,6 +460,19 @@ class Component extends DCLogic {
     /* la fotografia: prima e dopo */
     var cur = document.querySelector('.cursoreM');
     if (cur) { cur.addEventListener('input', function () { cur.parentNode.style.setProperty('--p', cur.value + '%'); }); }
+    /* le linee guida: le pagine si sfogliano da sole, una dopo l'altra */
+    var mazzo = document.querySelector('.mazzoM');
+    if (mazzo) {
+      var pag = [].slice.call(mazzo.querySelectorAll('.paginaM')), n = pag.length, visG = false;
+      var disponi = function () { pag.forEach(function (el, k) { var q = (k - self.state.pg + n) % n; el.style.setProperty('--p', q); el.classList.toggle('lontanaM', q > 3); }); };
+      disponi(); vede(mazzo, function (v) { visG = v; });
+      setInterval(function () {
+        if (!visG) { return; }
+        var su = pag[self.state.pg]; su.classList.add('esceM');
+        self.setState({ pg: (self.state.pg + 1) % n }); disponi(); su.classList.remove('lontanaM');
+        setTimeout(function () { su.classList.remove('esceM'); su.classList.add('lontanaM'); }, 1100);
+      }, 2600);
+    }
     /* sito e linee guida: le pagine vere, rimpicciolite dentro lo schermo */
     var scala = function (s) { var f = s.querySelector('iframe'), m = window.innerWidth < 761 && s.getAttribute('data-wm'), w = +(m ? s.getAttribute('data-wm') : s.getAttribute('data-w')), h = +(m ? s.getAttribute('data-hm') : s.getAttribute('data-h')), k = s.clientWidth / w; s.style.aspectRatio = w + '/' + h; f.style.width = w + 'px'; f.style.height = h + 'px'; f.style.transform = 'scale(' + k + ')'; };
     document.querySelectorAll('.schermoM').forEach(function (s) {
@@ -461,6 +492,8 @@ class Component extends DCLogic {
     var self = this, st = this.state;
     return Object.assign(this.valsIndice(), {
       icone: this.IC.map(function (c, i) { var j = ICONE[c[0]], on = i === st.ic; return { nome: c[1], v: j.v, d: j.d, cls: on ? 'on' : '', on: on ? 'true' : 'false', scegli: function () { self._fermoI = true; self.scegliIcona(i); } }; }),
+      pagine: this.PG.map(function (g, k) { return { src: g[0], k: k }; }),
+      gNum: ('0' + (st.pg + 1)).slice(-2) + ' / ' + this.PG.length, gNome: this.PG[st.pg][1],
       icNome: this.IC[st.ic][1],
       lc0: st.lp === 'logo' ? 'on' : '', lc1: st.lp === 'picto' ? 'on' : '', lp0: st.lp === 'logo' ? 'true' : 'false', lp1: st.lp === 'picto' ? 'true' : 'false',
       vediLogo: function () { self._fermoL = true; if (self._forma) { self._forma('logo'); } self.setState({ lp: 'logo' }); },

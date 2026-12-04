@@ -209,6 +209,39 @@ html{scroll-behavior:smooth}
 .localeU button{flex:0 0 64vw;scroll-snap-align:center}
 }
 @media (hover: none), (pointer: coarse){.provaW{display:none}}
+/* le icone del sito del pub (disegni originali di Emma): sulla griglia, poi al neon */
+.iconeU{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%;padding:2% 0 56px;background:#050505}
+.icoU{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(14px,2vw,26px);min-width:0;aspect-ratio:1/1.05;padding:6% 4%;-webkit-tap-highlight-color:transparent}
+.dueI{position:relative;width:52%;aspect-ratio:1/1}
+.dueI svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;fill:none;stroke-linejoin:miter}
+.costrI{stroke:#C8141B;transition:opacity .6s}
+.costrI .scintillaU{fill:#C8141B}
+.iconeU.neon .costrI{opacity:0}
+.neonI{stroke:#FFE9E6;opacity:0;filter:drop-shadow(0 0 1.5px #FFFFFF) drop-shadow(0 0 6px #C8141B) drop-shadow(0 0 16px rgba(200,20,27,.8))}
+.iconeU.neon .neonI{opacity:1;animation:accendi 1.2s var(--d,0s) both}
+.icoU p{margin:0;color:rgba(255,233,230,.6);font-size:12px;font-weight:600;letter-spacing:.08em;line-height:1.35;text-transform:uppercase;text-align:center;transition:color .3s}
+.icoU.va p{color:#FFE9E6}
+.icoU g,.icoU path,.icoU circle,.icoU rect{transform-box:view-box}
+.bottigliaU{transform-origin:0 0}
+.icoU.va .bottigliaU{animation:giraB 1.6s cubic-bezier(.2,.8,.2,1)}
+@keyframes giraB{to{transform:rotate(720deg)}}
+.levaU{transform-origin:56px 14px}
+.icoU.va .levaU{animation:levaU 1s cubic-bezier(.3,.7,.2,1)}
+@keyframes levaU{0%,100%{transform:none}30%,55%{transform:scaleY(-1)}}
+.icoU.va .rulliU{animation:rulliU 1s steps(1)}
+@keyframes rulliU{0%,100%{opacity:1}20%,40%,60%{opacity:.15}30%,50%{opacity:1}}
+.icoU.va .neonI .micciaU{stroke-dasharray:1;animation:micciaU 1.5s linear}
+@keyframes micciaU{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.scintillaU{transform-box:fill-box !important;transform-origin:center}
+.icoU.va .scintillaU{animation:scintillaU 1.5s}
+@keyframes scintillaU{0%,100%{transform:none}10%,30%,50%,70%{transform:scale(1.6)}20%,40%,60%,80%{transform:scale(.8)}}
+.codaU{transform-origin:13px 40px}
+.icoU.va .codaU{animation:codaU 1s ease-in-out}
+@keyframes codaU{0%,100%{transform:none}20%,60%{transform:rotate(-22deg)}40%,80%{transform:rotate(16deg)}}
+.occhioU{transform-box:fill-box !important;transform-origin:center}
+.icoU.va .occhioU{animation:occhioU 1s}
+@keyframes occhioU{0%,40%,60%,100%{transform:none}50%{transform:scaleY(.1)}}
+@media (max-width: 760px){.iconeU{grid-template-columns:repeat(2,minmax(0,1fr));padding-bottom:52px}.icoU p{font-size:11px}}
 /* testata: il sito vero in grande */
 .sitoU{display:flex;align-items:center;justify-content:center;margin:0 4vw 4vh}
 .eroe7 .sitoU{flex:1 1 auto;min-height:0}
@@ -320,6 +353,11 @@ if(v>=1){c.classList.add('via');setTimeout(function(){c.remove()},700);return}re
     <svg class="luceU" viewBox="191.2 697.5 967.6 172.2" aria-hidden="true"></svg>
     <div class="schedeU"><button type="button" class="{{lc0}}" onClick="{{vediGriglia}}" aria-pressed="{{lp0}}">La griglia</button><button type="button" class="{{lc1}}" onClick="{{vediNeon}}" aria-pressed="{{lp1}}">Il neon</button></div>
   </div></section>
+  <section class="blocco7 rivela"><p class="et7">Le icone</p><p class="tx7">Per il sito ho disegnato anche le icone, con lo stesso tratto del logo: solo linee dritte e angoli retti. Ci sono i tre giochi del locale, Chi offre?, Lasciati consigliare dalla fortuna e La miccia, e il cane, perché al pub i cani sono i benvenuti.</p></section>
+  <section class="vis7 rivela"><div class="iconeU" role="list" aria-label="Le icone del sito di Underground, disegnate e poi accese al neon">
+    <sc-for list="{{icoU}}" as="c" hint-placeholder-count="4"><div class="icoU" role="listitem"><div class="dueI" data-i="{{c.i}}" aria-hidden="true"></div><p>{{c.nome}}</p></div></sc-for>
+    <div class="schedeU"><button type="button" class="{{ic0}}" onClick="{{vediGrigliaI}}" aria-pressed="{{ip0}}">La base</button><button type="button" class="{{ic1}}" onClick="{{vediNeonI}}" aria-pressed="{{ip1}}">Il neon</button></div>
+  </div></section>
   <section class="blocco7 rivela"><p class="et7">Nel locale</p><p class="tx7">Il logo nel locale: sull'insegna all'ingresso, sopra le bottiglie del bancone e sulle magliette dello staff.</p></section>
   <section class="localeU rivela" aria-label="Foto del locale">
     <sc-for list="{{locale}}" as="f" hint-placeholder-count="5"><button type="button" onClick="{{f.apri}}" aria-label="{{f.alt}}"><img src="{{f.src}}" alt="" loading="lazy"></button></sc-for>
@@ -399,7 +437,14 @@ class Component extends DCLogic {
         'M1066.1,724v119.2h66.2v-119.2H1066.1ZM1119.1,830h-39.7v-92.7h39.7V830Z'
       ]
     };
-    this.state = { sopra: '', dentro: false, mx: -100, my: -100, apertoC: false, apertoP: false, lb: -1, lm: 'griglia' };
+    /* le icone che Emma ha disegnato per il sito del pub (src/components: GameArt, Dog) */
+    this.ICO = [
+      { nome: 'Chi offre?', vb: '-66 -66 132 132', sw: 5, x: '<g transform="rotate(38)"><g class="bottigliaU"><path d="M-8 -60H8V-31L17 -17V52H-17V-17L-8 -31ZM-8 -50H8M-17 6H17M-17 32H17"/></g></g>' },
+      { nome: 'Lasciati consigliare dalla fortuna', vb: '-66 -66 132 132', sw: 5, x: '<path d="M-54 -32H42V32H-54ZM-22 -32V32M10 -32V32"/><g class="rulliU"><path d="M-45 0H-31M-13 0H1M19 0H33"/></g><g class="levaU"><path d="M42 14H56V-28"/><circle cx="56" cy="-36" r="7"/></g>' },
+      { nome: 'La miccia', vb: '200 200 680 680', sw: 27, x: '<path d="M285.6 270.8V794.5H794.5V270.8"/><path class="micciaU" pathLength="1" d="M550.4 351.4L356 545.7L540 729.7L724 545.7L633.7 455.5L537.8 551.5"/><circle class="scintillaU" cx="550" cy="351" r="20" fill="#FFE9E6"/>' },
+      { nome: 'Il cane', vb: '0 -14 120 120', sw: 6, x: '<path class="codaU" d="M13 14V43"/><path d="M10 40H70V10H82V22H110V40H94V84H80V58H36V84H22V40"/><path class="occhioU" d="M88 28.5V34.5" stroke-width="7"/>' }
+    ];
+    this.state = { sopra: '', dentro: false, mx: -100, my: -100, apertoC: false, apertoP: false, lb: -1, lm: 'griglia', im: 'griglia' };
   }
   componentDidMount() {
     var self = this, UG = this.UG, NS = 'http://www.w3.org/2000/svg';
@@ -444,6 +489,28 @@ class Component extends DCLogic {
       this._modo = function (m) { lt.classList.toggle('neon', m === 'neon'); self.setState({ lm: m }); };
       this._visL = false; vede(lt, function (v) { self._visL = v; });
       setInterval(function () { if (!self._visL || self._fermoL) { return; } self._modo(self.state.lm === 'neon' ? 'griglia' : 'neon'); }, 3800);
+    }
+    /* le icone: il disegno di base, poi il neon */
+    var pannI = document.querySelector('.iconeU');
+    if (pannI) {
+      pannI.querySelectorAll('.dueI').forEach(function (box, n) {
+        var c = self.ICO[+box.getAttribute('data-i')];
+        var svg = function (cls) { return '<svg class="' + cls + '" viewBox="' + c.vb + '" stroke-width="' + c.sw + '">' + c.x + '</svg>'; };
+        box.innerHTML = svg('costrI') + svg('neonI');
+        box.querySelector('.neonI').style.setProperty('--d', (n * .18).toFixed(2) + 's');
+      });
+      this._modoI = function (m) { pannI.classList.toggle('neon', m === 'neon'); self.setState({ im: m }); };
+      var visP = false; vede(pannI, function (v) { visP = v; });
+      setInterval(function () { if (!visP || self._fermoI) { return; } self._modoI(self.state.im === 'neon' ? 'griglia' : 'neon'); }, 4200);
+    }
+    /* le icone: ognuna fa il suo piccolo gesto, a turno o al passaggio */
+    var icone = [].slice.call(document.querySelectorAll('.icoU'));
+    if (icone.length) {
+      var gioca = function (el) { if (el._va) { return; } el._va = true; el.classList.add('va'); setTimeout(function () { el.classList.remove('va'); el._va = false; }, 1700); };
+      var sopraI = false, visI = false, turno = 0;
+      icone.forEach(function (el) { el.addEventListener('mouseenter', function () { sopraI = true; gioca(el); }); el.addEventListener('mouseleave', function () { sopraI = false; }); el.addEventListener('click', function () { gioca(el); }); });
+      vede(document.querySelector('.iconeU'), function (v) { visI = v; });
+      setInterval(function () { if (!visI || sopraI) { return; } gioca(icone[turno % icone.length]); turno++; }, 2000);
     }
     /* testata: il sito in grande, misurato sullo spazio che c'è */
     var gW = document.querySelector('.grandeW');
@@ -500,6 +567,10 @@ class Component extends DCLogic {
     return Object.assign(this.valsIndice(), {
       locale: F.map(function (f, k) { return { src: f[0], alt: f[1], apri: function () { self.setState({ lb: k }); } }; }),
       lc0: st.lm === 'griglia' ? 'on' : '', lc1: st.lm === 'neon' ? 'on' : '', lp0: st.lm === 'griglia' ? 'true' : 'false', lp1: st.lm === 'neon' ? 'true' : 'false',
+      icoU: this.ICO.map(function (c, i) { return { i: i, nome: c.nome }; }),
+      ic0: st.im === 'griglia' ? 'on' : '', ic1: st.im === 'neon' ? 'on' : '', ip0: st.im === 'griglia' ? 'true' : 'false', ip1: st.im === 'neon' ? 'true' : 'false',
+      vediGrigliaI: function () { self._fermoI = true; if (self._modoI) { self._modoI('griglia'); } },
+      vediNeonI: function () { self._fermoI = true; if (self._modoI) { self._modoI('neon'); } },
       vediGriglia: function () { self._fermoL = true; if (self._modo) { self._modo('griglia'); } },
       vediNeon: function () { self._fermoL = true; if (self._modo) { self._modo('neon'); } },
       lbNascosto: st.lb >= 0 ? 'false' : 'true', lbOp: st.lb >= 0 ? 1 : 0, lbPe: st.lb >= 0 ? 'auto' : 'none',

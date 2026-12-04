@@ -83,3 +83,14 @@ I file in questa cartella hanno nomi in codice. Qui trovi da quale file original
 | a/f9501a707fcce75b3ae9dc2981ae4f4b.jpg | spalla.jpg (Centro Mind/Brand guidelines/img) | mind.html |
 | a/c0cc9c2537d86ece0aa4817c6a155c65.jpg | pittogramma di Mind in grana, disegnato per l'indice | acito.html, edicola518.html, index.html, leave-the-spikes.html, mind.html, tesi.html, underground.html |
 | a/9ac2085cfe177e294169cef254c0397d.svg | mind-logo-avorio.svg (Centro Mind/Brand guidelines/scarica) | mind.html |
+| a/40df932046a74998aeb52a844bfe89f0.jpg | linee guida di Mind, capitolo copertina (foto dello schermo) | mind.html |
+| a/81e7442866e5822c4d98ed57f9d81e4c.jpg | linee guida di Mind, capitolo logo (foto dello schermo) | mind.html |
+| a/44ed84dfa96645a882c9aac59c60dde7.jpg | linee guida di Mind, capitolo pittogramma (foto dello schermo) | mind.html |
+| a/b81f98749ecb93a7f628e8aaecfbcd98.jpg | linee guida di Mind, capitolo colori (foto dello schermo) | mind.html |
+| a/9c277dad7d0c374b5a4afd70c08f21e2.jpg | linee guida di Mind, capitolo tipografia (foto dello schermo) | mind.html |
+| a/ffebea8206311bdf4009179d10b33e98.jpg | linee guida di Mind, capitolo grana (foto dello schermo) | mind.html |
+| a/9a5bf0f5b491af8ddf95d4493adcea12.jpg | linee guida di Mind, capitolo icone (foto dello schermo) | mind.html |
+| a/051c4da30262218efc613599e45dbd5f.jpg | linee guida di Mind, capitolo fotografia (foto dello schermo) | mind.html |
+| a/d9593d1acfbc28ffbc069404042d17f0.jpg | linee guida di Mind, capitolo voce (foto dello schermo) | mind.html |
+| a/f96f6d32f645eefe9d30d156dbdb707d.jpg | linee guida di Mind, capitolo applicazioni (foto dello schermo) | mind.html |
+| a/00fa671925b5ab4dea87dbbc6b51cb9d.jpg | linee guida di Mind, capitolo social (foto dello schermo) | mind.html |

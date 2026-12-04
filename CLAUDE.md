@@ -32,9 +32,9 @@ Online su GitHub Pages: https://emmasimoncelli.github.io/portfolio/ (repository 
 | File | Cosa contiene |
 |---|---|
 | `index.html` | About me: caricamento con stella, nastro di anteprime animate e trascinabili, foto, testo, indice progetti, catalogo CV (Work, Education, Software, Skills), contatti |
-| `underground.html` | Underground (brand identity & web design): in testata il sito vero del pub dentro computer e telefono (clic per provarlo; mai pittogramma e scritta insieme, scelta di Emma), pittogramma col ghiaccio che gira nel bicchiere (clic = gira più forte), lettering tra griglia dei moduli e neon, testo del sito con "Visita il sito", foto "Nel locale". Tracciati originali del logo (Loghi/SVG) nella classe JavaScript |
+| `underground.html` | Underground (brand identity & web design): in testata il sito vero del pub dentro computer e telefono (clic per provarlo; mai pittogramma e scritta insieme, scelta di Emma), pittogramma col ghiaccio che gira nel bicchiere (clic = gira più forte), lettering tra griglia dei moduli e neon, testo del sito con "Visita il sito", "Le icone" del sito (giochi e cane: solo "La base" e "Il neon", niente griglie, scelta di Emma; si muovono al passaggio), foto "Nel locale". Tracciati originali del logo (Loghi/SVG) nella classe JavaScript |
 | `tesi.html` | Let's stop trying to make all the edges smooth (tesi, editorial) |
-| `mind.html` | Mind (brand identity & web design): pittogramma in grana che respira, logo che diventa pittogramma, 16 icone, colori, foto prima/dopo, sito e linee guida dal vivo dentro gli schermi, biglietto che si gira |
+| `mind.html` | Mind (brand identity & web design): pittogramma in grana che respira, logo che diventa pittogramma, 16 icone, colori, foto prima/dopo, sito dal vivo dentro gli schermi, linee guida NON navigabili nella pagina (scelta di Emma): mazzo di pagine che si sfogliano da sole con pulsante "Apri le linee guida", biglietto che si gira |
 | `grani.js` | Motore della grana di Mind (copiato dalle linee guida di Mind, con le animazioni sempre attive) e tracciati originali di logo e pittogramma. Usato da `mind.html` e dal nastro in `index.html` |
 | `mind-icone.js` | Le 16 icone di Mind con i tracciati originali di Emma (copia di `Centro Mind/Brand guidelines/icone.js`) |
 | `leave-the-spikes.html` | Leave the Spikes to the Punks (poster) |
