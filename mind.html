@@ -71,7 +71,7 @@ a{color:var(--tx)}a:hover{color:#B4A9B8}
 }
 .tendinaI .btn-menu:hover,.tendinaI a:hover,.tendina .btn-menu:hover,.tendina a:hover{color:#C9A8FF}
 /* ---- Mind 2026: grana, sito e linee guida ---- */
-.eroeM{position:relative;margin:0 4vw 4vh;height:min(74svh,760px);background:#F6F2EC;color:#3E2A3D;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:manipulation}
+.eroeM{position:relative;margin:0 0 4vh;height:min(74svh,760px);background:#F6F2EC;color:#3E2A3D;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:manipulation}
 .eroeM canvas{display:block;width:100%;height:100%;min-height:0}
 .testoM{display:flex;flex-direction:column;justify-content:space-between;gap:28px;padding:clamp(24px,3.4vw,56px);font-family:Raleway,sans-serif}
 .logoM{display:block;width:clamp(110px,11vw,170px);height:auto}
@@ -127,19 +127,15 @@ a{color:var(--tx)}a:hover{color:#B4A9B8}
 .provaW span{position:absolute;left:50%;bottom:6%;transform:translateX(-50%);padding:6px 12px 5px;background:#3E2A3D;color:#EEE6DA;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;opacity:0;transition:opacity .3s}
 .provaW:hover span,.provaW:focus-visible span{opacity:1}
 .schermoM.attivo .provaW{display:none}
-.sfogliaM{position:relative;display:block;width:100%;height:min(76svh,720px);background:#EEE6DA;overflow:hidden;text-decoration:none;color:#3E2A3D;-webkit-tap-highlight-color:transparent}
-.mazzoM{position:absolute;left:50%;top:44%;width:min(64%,calc(58svh * 1.6),860px);aspect-ratio:1440/900;transform:translate(-50%,-50%)}
+.sfogliaM{position:relative;display:block;width:100%;padding:clamp(48px,6vw,84px) 0 0;text-decoration:none;color:inherit;-webkit-tap-highlight-color:transparent}
+.mazzoM{position:relative;display:block;width:min(82%,1080px);aspect-ratio:1440/900;margin:0 auto;transform:translateX(-3.6%)}
 .paginaM{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;box-shadow:0 18px 40px -14px rgba(46,32,38,.45);transform:translate(calc(var(--p,0) * 2.4%),calc(var(--p,0) * -3.2%)) scale(calc(1 - var(--p,0) * .05));opacity:calc(1 - var(--p,0) * .22);z-index:calc(20 - var(--p,0));transition:transform 1s cubic-bezier(.3,.7,.2,1),opacity 1s}
 .paginaM.lontanaM{opacity:0}
 .paginaM.esceM{z-index:30;animation:esceM 1.1s cubic-bezier(.55,0,.3,1) forwards}
 @keyframes esceM{0%{transform:none;opacity:1}100%{transform:translate(-78%,14%) rotate(-9deg);opacity:0}}
-.capM{position:absolute;left:clamp(18px,2.4vw,36px);bottom:clamp(16px,2.2vw,30px);display:flex;align-items:baseline;gap:12px;font-family:Raleway,sans-serif;font-size:15px;font-weight:300}
+.capM{display:flex;justify-content:center;align-items:baseline;gap:12px;margin-top:clamp(18px,2vw,28px);font-family:Raleway,sans-serif;font-size:15px;font-weight:300}
 .capM b{font-weight:400;font-size:12px;letter-spacing:.08em;opacity:.7}
-.ctaM{position:absolute;right:clamp(18px,2.4vw,36px);bottom:clamp(14px,2vw,26px);display:inline-flex;align-items:center;gap:10px;padding:11px 18px 10px;background:#3E2A3D;color:#EEE6DA;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;transition:background .3s}
-.ctaM svg{width:11px;height:11px;transform:rotate(-45deg);overflow:visible;transition:transform .3s}
-.ctaM path{fill:none;stroke:currentColor;stroke-width:1.6}
-@media (hover: hover){.sfogliaM:hover .ctaM{background:#7D8466}.sfogliaM:hover .ctaM svg{transform:rotate(0)}}
-@media (max-width: 760px){.sfogliaM{height:auto;aspect-ratio:auto;padding:9vw 0 0}.mazzoM{position:relative;left:auto;top:auto;display:block;width:80%;margin:0 auto 0 7%;transform:none}.capM{position:static;padding:7vw 5vw 0}.ctaM{position:static;display:flex;justify-content:center;margin:14px 5vw 5vw}}
+@media (max-width: 760px){.sfogliaM{padding-top:11vw}.mazzoM{width:88%}}
 .guidaW{width:min(100%,1100px)}
 .cartaM{position:relative;display:block;aspect-ratio:1100/712;transform-style:preserve-3d;transition:transform 1.2s cubic-bezier(.33,0,.15,1)}
 .facciaM{position:absolute;inset:0;display:block;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;container-type:inline-size;box-shadow:0 18px 40px -16px rgba(46,32,38,.45)}
@@ -149,7 +145,7 @@ a{color:var(--tx)}a:hover{color:#B4A9B8}
 .facciaM .tlM{position:absolute;left:8%;bottom:13%;font-family:Raleway,sans-serif;font-size:2.2cqw;font-weight:300;letter-spacing:.2em;text-transform:uppercase;color:#EEE6DA}
 .retroM .tlM{left:auto;right:8%;text-align:right;line-height:1.8;color:#3E2A3D;letter-spacing:.12em;text-transform:none}
 @media (max-width: 760px){
-.eroeM{height:auto;grid-template-columns:1fr;margin:0 5vw 3vh}
+.eroeM{height:auto;grid-template-columns:1fr;margin:0 0 3vh}
 .eroeM canvas{order:-1;aspect-ratio:1/1;height:auto}
 .testoM{padding:6px 22px 24px;gap:18px}
 .fraseM{font-size:12vw}
@@ -196,6 +192,7 @@ html{scroll-behavior:smooth}
 .stretto7{justify-items:center}.stretto7 img{width:auto;max-width:min(100%,620px);max-height:88svh}
 .vis7{display:flex;justify-content:center;padding:2vh 4vw 4vh}
 .vis7 > *{max-width:100%}
+.pienoM{padding-left:0 !important;padding-right:0 !important}
 .vis7 .compo5{height:min(64svh,620px)}
 .vis7 .palco-picto{width:min(30vw,44vh,340px) !important}
 .split7{display:grid;grid-template-columns:min(60vh,600px) minmax(0,720px);justify-content:start;gap:4vw;align-items:center;padding:4vh 4vw}
@@ -320,16 +317,16 @@ if(v>=1){c.classList.add('via');setTimeout(function(){c.remove()},700);return}re
   </div>
   </section>
   <section class="blocco7 rivela" id="inizio7"><p class="et7">Il concetto</p><p class="tx7">La lettera «i» del logo prende la forma di una figura umana con le braccia aperte, che sembra abbracciare le lettere vicine. Un segno che richiama l'approccio di Mind, dove la cura del corpo si accompagna all'attenzione per il benessere della persona nella sua totalità.</p></section>
-  <section class="vis7 rivela"><div class="palcoM" role="img" aria-label="Il logo di Mind fatto di grani che diventa il pittogramma"><canvas class="granaL" aria-hidden="true"></canvas><div class="schedeM"><button type="button" class="{{lc0}}" onClick="{{vediLogo}}" aria-pressed="{{lp0}}">Il logo</button><button type="button" class="{{lc1}}" onClick="{{vediPicto}}" aria-pressed="{{lp1}}">Il pittogramma</button></div></div></section>
+  <section class="vis7 pienoM rivela"><div class="palcoM" role="img" aria-label="Il logo di Mind fatto di grani che diventa il pittogramma"><canvas class="granaL" aria-hidden="true"></canvas><div class="schedeM"><button type="button" class="{{lc0}}" onClick="{{vediLogo}}" aria-pressed="{{lp0}}">Il logo</button><button type="button" class="{{lc1}}" onClick="{{vediPicto}}" aria-pressed="{{lp1}}">Il pittogramma</button></div></div></section>
   <section class="blocco7 rivela"><p class="et7">La grana e le icone</p><p class="tx7">Il pittogramma si scioglie in una polvere finissima di pallini, tono su tono: si raccoglie quando inspiri e si disperde quando espiri. Con la stessa grana prendono forma le sedici icone che ho disegnato a mano per i trattamenti.</p></section>
-  <section class="imm7 iconeM rivela">
+  <section class="imm7 iconeM pienoM rivela">
     <div class="tavolaM"><canvas class="granaI" aria-hidden="true"></canvas><p class="nomeM" aria-live="polite">{{icNome}}</p></div>
     <div class="grigliaM" role="group" aria-label="Le sedici icone di Mind">
       <sc-for list="{{icone}}" as="c" hint-placeholder-count="16"><button type="button" class="{{c.cls}}" onClick="{{c.scegli}}" aria-label="{{c.nome}}" aria-pressed="{{c.on}}" title="{{c.nome}}"><svg viewBox="{{c.v}}" aria-hidden="true"><path fill-rule="evenodd" d="{{c.d}}"/></svg></button></sc-for>
     </div>
   </section>
   <section class="blocco7 rivela"><p class="et7">I colori</p><p class="tx7">Quattro colori, prugna, avorio, oliva e lavanda, usati con calma: molto chiaro, poco scuro, pochissimo colore.</p></section>
-  <section class="imm7 coloriM rivela">
+  <section class="imm7 coloriM pienoM rivela">
     <div class="tintaM" role="list" aria-label="I colori di Mind e le loro proporzioni">
       <span role="listitem" style="flex: 40 1 0; background: #F6F2EC; color: #3E2A3D"><b>Carta</b>#F6F2EC</span>
       <span role="listitem" style="flex: 25 1 0; background: #EEE6DA; color: #3E2A3D"><b>Avorio</b>#EEE6DA</span>
@@ -349,7 +346,6 @@ if(v>=1){c.classList.add('via');setTimeout(function(){c.remove()},700);return}re
   <section class="vis7 rivela"><a class="sfogliaM" href="https://emmasimoncelli.github.io/mind-brand/" target="_blank" rel="noopener" aria-label="Apri le linee guida di Mind in una nuova scheda">
     <span class="mazzoM" aria-hidden="true"><sc-for list="{{pagine}}" as="g" hint-placeholder-count="11"><img class="paginaM" src="{{g.src}}" alt="" data-k="{{g.k}}" loading="lazy"></sc-for></span>
     <span class="capM" aria-live="polite"><b>{{gNum}}</b>{{gNome}}</span>
-    <span class="ctaM">Apri le linee guida <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M0.9 5 H8.3"/><path d="M5.1 1.7 L8.4 5 L5.1 8.3"/></svg></span>
   </a></section>
   <section class="blocco7 rivela"><p class="et7">Il biglietto da visita</p><p class="tx7">In stampa la grana lascia il posto alla carta: sul biglietto da visita il pittogramma è inciso a secco, prugna da un lato e avorio dall'altro.</p></section>
   <section class="imm7 gira7wrap rivela"><button type="button" class="gira7" onClick="{{giraB}}" aria-label="Gira il biglietto da visita" aria-pressed="{{bGirato}}"><span class="cartaM" style="transform: rotateY({{bRot}})"><span class="facciaM"><img src="a/70d9bb5ab9f613fd3bc114a310731427.jpg" alt="Fronte del biglietto da visita: pittogramma inciso a secco su carta prugna"><img class="logoB" src="a/9ac2085cfe177e294169cef254c0397d.svg" alt=""><span class="tlM">Centro estetico e olistico</span></span><span class="facciaM retroM"><img src="a/bf77fa7d8a59183622ae0b72b73613df.jpg" alt="Retro del biglietto da visita: pittogramma in rilievo su carta avorio"><span class="tlM">333 444 5566<br>info@mind.it<br>instagram mind.centro</span></span></span></button><p class="cornice nota7">Clicca per girarlo</p></section>
