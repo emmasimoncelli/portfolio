@@ -16,7 +16,8 @@ Online su GitHub Pages: https://emmasimoncelli.github.io/portfolio/ (repository 
 ## Regole del sito
 - Responsive obbligatorio: ogni immagine mostra il soggetto intero, il testo non si sovrappone mai alle immagini.
 - Le animazioni partono **sempre**, anche con "Riduci movimento" attivo (scelta di Emma).
-- Il sito si apre sempre dall'inizio: niente `#progetti` negli indirizzi. I link "Progetti/Contatti" dalle pagine progetto salvano la destinazione in `sessionStorage('vai')` e portano a `index.html` pulito.
+- Il sito si apre sempre dall'inizio: niente `#progetti` negli indirizzi. I link "Progetti/CV/Contatti" dalle pagine progetto salvano la destinazione in `sessionStorage('vai')` (`progetti`, `percorso`, `contatti`) e portano a `index.html` pulito.
+- Menu in alto (testata e barra che ricompare): Progetti · CV · Contatti. "CV" porta al catalogo CV (`#percorso`).
 - Niente numero di telefono di Emma sul sito.
 - Tutte le pagine progetto sono coordinate: testata con titolo, breve descrizione, riga info, pulsante "Approfondisci +", sotto le immagini del progetto, poi le sezioni (etichetta + testo + immagini), in fondo "Progetto successivo".
 - Tema chiaro di base (#EEF0F2, testo #141414) con interruttore chiaro/scuro (classe `scuro` su `<html>`, salvato in `localStorage('tema')`).
@@ -42,6 +43,7 @@ Online su GitHub Pages: https://emmasimoncelli.github.io/portfolio/ (repository 
 | `edicola518.html` | Edicola 518 (poster design & visuals) |
 | `dc.js` | Piccolo motore che fa funzionare le pagine (vedi sotto) |
 | `a/` | Immagini e video, con nomi in codice. `a/ELENCO.md` dice da quale file originale viene ciascuno e dove è usato |
+| `Emma_Simoncelli_CV.pdf` | Il CV di Emma, scaricabile da "Scarica il CV" (prima riga dei contatti, in viola). Copia di `Portfolio/Emma_Simoncelli_CV.pdf`: se Emma aggiorna il CV, ricopiarlo qui |
 | `favicon.svg`, `favicon-180.png`, `og.png` | Icona e immagine di condivisione |
 
 Ordine dei progetti (indice e "Progetto successivo"): Underground → Tesi → Mind → Leave the Spikes → Acito → Edicola 518 → di nuovo Underground.
