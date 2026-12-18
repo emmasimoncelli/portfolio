@@ -184,13 +184,11 @@ html{scroll-behavior:smooth}
 .barraB span{flex:1;margin-left:10px;max-width:340px;height:18px;border-radius:5px;background:#2C2C2C;color:#9A9A9A;font-size:10px;line-height:18px;padding:0 10px;overflow:hidden;white-space:nowrap}
 .telM{margin:0;padding:8px;border-radius:13% / 6.2%;background:#161616;box-shadow:0 0 0 1px #333,0 18px 40px rgba(20,20,40,.22)}
 .telM .schermoM{border-radius:10% / 4.7%}
-.schermoM{position:relative;overflow:hidden;background:#050505}
-.schermoM iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0;pointer-events:none;background:#050505}
-.schermoM.attivo iframe{pointer-events:auto}
-.provaW{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:transparent;cursor:pointer}
-.provaW span{position:absolute;left:50%;bottom:6%;transform:translateX(-50%);padding:6px 12px 5px;background:#C8141B;color:#FFFFFF;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;opacity:0;transition:opacity .3s}
-.provaW:hover span,.provaW:focus-visible span{opacity:1}
-.schermoM.attivo .provaW{display:none}
+.schermoM{position:relative;overflow:hidden;background:#050505;aspect-ratio:1440/900}
+.telM .schermoM{aspect-ratio:390/844}
+.schermoM video{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;background:#050505}
+.scorri7.grande7{gap:12px;padding:15px 24px 14px;font-size:15px;letter-spacing:.09em}.grande7 svg{width:14px;height:14px}
+@media (max-width: 760px){.scorri7.grande7{padding:14px 20px 13px;font-size:14px}}
 .localeU{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1vw;padding:0 4vw;margin-bottom:2vw}
 .localeU button{display:block;padding:0;border:0;border-radius:0;background:#050505;overflow:hidden;aspect-ratio:3/4;-webkit-appearance:none;appearance:none}
 .localeU img{display:block;width:100%;height:100%;object-fit:cover;filter:brightness(.82);transition:filter .4s,transform .6s cubic-bezier(.2,.8,.2,1)}
@@ -208,7 +206,6 @@ html{scroll-behavior:smooth}
 .localeU::-webkit-scrollbar{display:none}
 .localeU button{flex:0 0 64vw;scroll-snap-align:center}
 }
-@media (hover: none), (pointer: coarse){.provaW{display:none}}
 /* le icone del sito del pub (disegni originali di Emma): sulla griglia, poi al neon */
 .iconeU{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%;padding:2% 0 56px;background:#050505}
 .icoU{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(14px,2vw,26px);min-width:0;aspect-ratio:1/1.05;padding:6% 4%;-webkit-tap-highlight-color:transparent}
@@ -335,12 +332,12 @@ if(v>=1){c.classList.add('via');setTimeout(function(){c.remove()},700);return}re
 
   <div class="sitoU" aria-label="Il sito di Underground da computer e da telefono">
     <div class="compoW grandeW">
-      <figure class="browserM"><div class="barraB" aria-hidden="true"><i></i><i></i><i></i><span>emmasimoncelli.github.io/underground</span></div><div class="schermoM" data-w="1440" data-h="900"><iframe src="https://emmasimoncelli.github.io/underground/it/" title="Il sito di Underground da computer" loading="lazy" tabindex="-1"></iframe><button type="button" class="provaW"><span>Clicca per provarlo</span></button></div></figure>
-      <figure class="telM"><div class="schermoM" data-w="390" data-h="844"><iframe src="https://emmasimoncelli.github.io/underground/it/" title="Il sito di Underground da telefono" loading="lazy" tabindex="-1"></iframe><button type="button" class="provaW"><span>Clicca per provarlo</span></button></div></figure>
+      <figure class="browserM"><div class="barraB" aria-hidden="true"><i></i><i></i><i></i><span>emmasimoncelli.github.io/underground</span></div><div class="schermoM"><video data-src="a/bbc556d1bd907b9d267cb37ee019289a.mp4" poster="a/0d4994f41f07880ba3f7d3a8b1825d05.jpg" muted loop playsinline autoplay preload="none" aria-label="Navigazione nel sito di Underground da computer"></video></div></figure>
+      <figure class="telM"><div class="schermoM"><video data-src="a/c0b21f1d1e2f28f6351a9df5ff1853b4.mp4" poster="a/3674f07d19627a95637050a2121dd856.jpg" muted loop playsinline autoplay preload="none" aria-label="Navigazione nel sito di Underground da telefono"></video></div></figure>
     </div>
   </div>
   </section>
-  <section class="blocco7 rivela" id="inizio7"><p class="et7">Il sito web</p><p class="tx7">Ho curato il web design del sito del locale. Dal sito si può sfogliare il menù, prenotare un tavolo e scoprire gli eventi in programma. Il nero e il rosso neon dell'identità diventano l'interfaccia e il pittogramma ritorna nelle icone.</p><a class="cornice scorri7 vai7" href="https://emmasimoncelli.github.io/underground/" target="_blank" rel="noopener">Visita il sito <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M0.9 5 H8.3"/><path d="M5.1 1.7 L8.4 5 L5.1 8.3"/></svg></a></section>
+  <section class="blocco7 rivela" id="inizio7"><p class="et7">Il sito web</p><p class="tx7">Ho curato il web design del sito del locale. Dal sito si può sfogliare il menù, prenotare un tavolo e scoprire gli eventi in programma. Il nero e il rosso neon dell'identità diventano l'interfaccia e il pittogramma ritorna nelle icone.</p><a class="cornice scorri7 vai7 grande7" href="https://emmasimoncelli.github.io/underground/" target="_blank" rel="noopener">Visita il sito <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M0.9 5 H8.3"/><path d="M5.1 1.7 L8.4 5 L5.1 8.3"/></svg></a></section>
   <section class="blocco7 rivela"><p class="et7">Il pittogramma</p><p class="tx7">Il simbolo nasce dall'unione delle iniziali U e G, reinterpretate attraverso due elementi legati al mondo del bar: la U richiama la forma di un bicchiere, mentre la G, ruotata, rappresenta un cubetto di ghiaccio.</p></section>
   <section class="vis7 rivela"><button type="button" class="ghiaccioU" aria-label="Il pittogramma: la G, il cubetto di ghiaccio, gira dentro la U, il bicchiere. Clicca per farlo girare più forte">
     <span class="aloneU" aria-hidden="true"></span>
@@ -518,14 +515,11 @@ class Component extends DCLogic {
       var misura = function () { var b = gW.parentNode; if (window.innerWidth < 761) { gW.style.width = ''; return; } var W = b.clientWidth, H = b.clientHeight; gW.style.width = Math.max(320, Math.min(W, (H * .92 - 30) / .62)) + 'px'; };
       new ResizeObserver(misura).observe(gW.parentNode); misura();
     }
-    /* il sito: la pagina vera, rimpicciolita dentro lo schermo */
-    var scala = function (s) { var f = s.querySelector('iframe'), w = +s.getAttribute('data-w'), h = +s.getAttribute('data-h'), k = s.clientWidth / w; s.style.aspectRatio = w + '/' + h; f.style.width = w + 'px'; f.style.height = h + 'px'; f.style.transform = 'scale(' + k + ')'; };
-    document.querySelectorAll('.schermoM').forEach(function (s) {
-      new ResizeObserver(function () { scala(s); }).observe(s); scala(s);
-      var b = s.querySelector('.provaW'), f = s.querySelector('iframe');
-      if (b) { b.addEventListener('click', function () { s.classList.add('attivo'); f.removeAttribute('tabindex'); try { f.focus(); } catch (e) {} }); }
-      s.addEventListener('mouseleave', function () { s.classList.remove('attivo'); f.setAttribute('tabindex', '-1'); });
-    });
+    /* il sito: i video della navigazione partono quando lo schermo arriva in vista */
+    var vids = document.querySelectorAll('.schermoM video');
+    var vedi = function (vd, on) { if (on) { if (!vd.src) { vd.src = vd.getAttribute('data-src'); } var p = vd.play(); if (p && p.catch) { p.catch(function () {}); } } else if (vd.src) { vd.pause(); } };
+    if ('IntersectionObserver' in window) { var io = new IntersectionObserver(function (L) { L.forEach(function (e) { vedi(e.target, e.isIntersecting); }); }, { rootMargin: '300px 0px' }); vids.forEach(function (vd) { io.observe(vd); }); }
+    else { vids.forEach(function (vd) { vedi(vd, true); }); }
   }
   posI(e) {
     if (!e || e.clientX === undefined) { return; }

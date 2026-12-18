@@ -120,13 +120,11 @@ a{color:var(--tx)}a:hover{color:#B4A9B8}
 .barraB span{flex:1;margin-left:10px;max-width:340px;height:18px;border-radius:5px;background:#2C2C2C;color:#9A9A9A;font-size:10px;line-height:18px;padding:0 10px;overflow:hidden;white-space:nowrap}
 .telM{margin:0;padding:8px;border-radius:13% / 6.2%;background:#161616;box-shadow:0 0 0 1px #333,0 18px 40px rgba(20,20,40,.22)}
 .telM .schermoM{border-radius:10% / 4.7%}
-.schermoM{position:relative;overflow:hidden;background:#F6F2EC}
-.schermoM iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0;pointer-events:none;background:#F6F2EC}
-.schermoM.attivo iframe{pointer-events:auto}
-.provaW{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:transparent;cursor:pointer}
-.provaW span{position:absolute;left:50%;bottom:6%;transform:translateX(-50%);padding:6px 12px 5px;background:#3E2A3D;color:#EEE6DA;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;opacity:0;transition:opacity .3s}
-.provaW:hover span,.provaW:focus-visible span{opacity:1}
-.schermoM.attivo .provaW{display:none}
+.schermoM{position:relative;overflow:hidden;background:#F6F2EC;aspect-ratio:1440/900}
+.telM .schermoM{aspect-ratio:390/844}
+.schermoM video{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;background:#F6F2EC}
+.scorri7.grande7{gap:12px;padding:15px 24px 14px;font-size:15px;letter-spacing:.09em}.grande7 svg{width:14px;height:14px}
+@media (max-width: 760px){.scorri7.grande7{padding:14px 20px 13px;font-size:14px}}
 .sfogliaM{position:relative;display:block;width:100%;padding:clamp(48px,6vw,84px) 0 0;text-decoration:none;color:inherit;-webkit-tap-highlight-color:transparent}
 .mazzoM{position:relative;display:block;width:min(82%,1080px);aspect-ratio:1440/900;margin:0 auto;transform:translateX(-3.6%)}
 .paginaM{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;box-shadow:0 18px 40px -14px rgba(46,32,38,.45);transform:translate(calc(var(--p,0) * 2.4%),calc(var(--p,0) * -3.2%)) scale(calc(1 - var(--p,0) * .05));opacity:calc(1 - var(--p,0) * .22);z-index:calc(20 - var(--p,0));transition:transform 1s cubic-bezier(.3,.7,.2,1),opacity 1s}
@@ -159,7 +157,6 @@ a{color:var(--tx)}a:hover{color:#B4A9B8}
 .compoW .telM{position:relative;width:min(72vw,300px)}
 .primaM{width:100%}
 }
-@media (hover: none), (pointer: coarse){.provaW{display:none}}
 .voce6{display:flex !important;justify-content:space-between;align-items:baseline;gap:24px}
 .kw6{flex:none;font-size:12px;font-weight:600;letter-spacing:.08em;line-height:1.3;text-transform:uppercase;color:rgba(var(--ln),.6);transition:color .25s;white-space:nowrap}
 .voce6:hover .kw6{color:#8C5CFF}
@@ -337,10 +334,10 @@ if(v>=1){c.classList.add('via');setTimeout(function(){c.remove()},700);return}re
   </section>
   <section class="blocco7 rivela"><p class="et7">La fotografia</p><p class="tx7">Gesti, mani, pelle e luce morbida. Ho ricolorato tutte le foto nello stesso tono prugna-seppia, desaturato e caldo, così sembrano scattate insieme.</p></section>
   <section class="imm7 uno7 rivela"><div class="primaM"><img src="a/7275ebe52aba9a629eb7edd8bcb08197.jpg" alt="La foto originale, a colori" loading="lazy"><img class="dopoM" src="a/f9501a707fcce75b3ae9dc2981ae4f4b.jpg" alt="La stessa foto ricolorata nel tono di Mind" loading="lazy"><span class="etM e1">Originale</span><span class="etM e2">Mind</span><span class="lineaM" aria-hidden="true"></span><input class="cursoreM" type="range" min="0" max="100" value="50" aria-label="Confronta la foto originale con quella ricolorata"></div><p class="cornice nota7">Trascina per confrontare</p></section>
-  <section class="blocco7 rivela"><p class="et7">Il sito web</p><p class="tx7">Ho curato il web design del sito di Mind, costruito intorno al respiro. Si apre con il pittogramma in grana che si raccoglie e si disperde, poi presenta il listino dei trattamenti e il buono regalo da richiedere.</p><a class="cornice scorri7 vai7" href="https://emmasimoncelli.github.io/mind/" target="_blank" rel="noopener">Visita il sito <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M0.9 5 H8.3"/><path d="M5.1 1.7 L8.4 5 L5.1 8.3"/></svg></a></section>
+  <section class="blocco7 rivela"><p class="et7">Il sito web</p><p class="tx7">Ho curato il web design del sito di Mind, costruito intorno al respiro. Si apre con il pittogramma in grana che si raccoglie e si disperde, poi presenta il listino dei trattamenti e il buono regalo da richiedere.</p><a class="cornice scorri7 vai7 grande7" href="https://emmasimoncelli.github.io/mind/" target="_blank" rel="noopener">Visita il sito <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M0.9 5 H8.3"/><path d="M5.1 1.7 L8.4 5 L5.1 8.3"/></svg></a></section>
   <section class="webM rivela" aria-label="Il sito di Mind da computer e da telefono"><div class="compoW">
-    <figure class="browserM"><div class="barraB" aria-hidden="true"><i></i><i></i><i></i><span>emmasimoncelli.github.io/mind</span></div><div class="schermoM" data-w="1440" data-h="900"><iframe src="https://emmasimoncelli.github.io/mind/" title="Il sito di Mind da computer" loading="lazy" tabindex="-1"></iframe><button type="button" class="provaW"><span>Clicca per provarlo</span></button></div></figure>
-    <figure class="telM"><div class="schermoM" data-w="390" data-h="844"><iframe src="https://emmasimoncelli.github.io/mind/" title="Il sito di Mind da telefono" loading="lazy" tabindex="-1"></iframe><button type="button" class="provaW"><span>Clicca per provarlo</span></button></div></figure>
+    <figure class="browserM"><div class="barraB" aria-hidden="true"><i></i><i></i><i></i><span>emmasimoncelli.github.io/mind</span></div><div class="schermoM"><video data-src="a/713a162de1d594b4f5aefd1a6ac5fa52.mp4" poster="a/4c469a9ed0725822598cde5ccf86e869.jpg" muted loop playsinline autoplay preload="none" aria-label="Navigazione nel sito di Mind da computer"></video></div></figure>
+    <figure class="telM"><div class="schermoM"><video data-src="a/c5e4bd850a495e798ce4f9c10429e657.mp4" poster="a/8640086699049a296a62da8b4718682c.jpg" muted loop playsinline autoplay preload="none" aria-label="Navigazione nel sito di Mind da telefono"></video></div></figure>
   </div></section>
   <section class="blocco7 rivela"><p class="et7">Le linee guida</p><p class="tx7">Ho raccolto le regole del brand in linee guida interattive: logo, pittogramma, colori, tipografia, grana, icone, fotografia e tono di voce.</p><a class="cornice scorri7 vai7" href="https://emmasimoncelli.github.io/mind-brand/" target="_blank" rel="noopener">Sfoglia le linee guida <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M0.9 5 H8.3"/><path d="M5.1 1.7 L8.4 5 L5.1 8.3"/></svg></a></section>
   <section class="vis7 rivela"><a class="sfogliaM" href="https://emmasimoncelli.github.io/mind-brand/" target="_blank" rel="noopener" aria-label="Apri le linee guida di Mind in una nuova scheda">
@@ -469,14 +466,11 @@ class Component extends DCLogic {
         setTimeout(function () { su.classList.remove('esceM'); su.classList.add('lontanaM'); }, 1100);
       }, 2600);
     }
-    /* sito e linee guida: le pagine vere, rimpicciolite dentro lo schermo */
-    var scala = function (s) { var f = s.querySelector('iframe'), m = window.innerWidth < 761 && s.getAttribute('data-wm'), w = +(m ? s.getAttribute('data-wm') : s.getAttribute('data-w')), h = +(m ? s.getAttribute('data-hm') : s.getAttribute('data-h')), k = s.clientWidth / w; s.style.aspectRatio = w + '/' + h; f.style.width = w + 'px'; f.style.height = h + 'px'; f.style.transform = 'scale(' + k + ')'; };
-    document.querySelectorAll('.schermoM').forEach(function (s) {
-      new ResizeObserver(function () { scala(s); }).observe(s); scala(s);
-      var b = s.querySelector('.provaW'), f = s.querySelector('iframe');
-      if (b) { b.addEventListener('click', function () { s.classList.add('attivo'); f.removeAttribute('tabindex'); try { f.focus(); } catch (e) {} }); }
-      s.addEventListener('mouseleave', function () { s.classList.remove('attivo'); f.setAttribute('tabindex', '-1'); });
-    });
+    /* il sito: i video della navigazione partono quando lo schermo arriva in vista */
+    var vids = document.querySelectorAll('.schermoM video');
+    var vedi = function (vd, on) { if (on) { if (!vd.src) { vd.src = vd.getAttribute('data-src'); } var p = vd.play(); if (p && p.catch) { p.catch(function () {}); } } else if (vd.src) { vd.pause(); } };
+    if ('IntersectionObserver' in window) { var io = new IntersectionObserver(function (L) { L.forEach(function (e) { vedi(e.target, e.isIntersecting); }); }, { rootMargin: '300px 0px' }); vids.forEach(function (vd) { io.observe(vd); }); }
+    else { vids.forEach(function (vd) { vedi(vd, true); }); }
   }
   scegliIcona(i) { this.setState({ ic: i }); if (this._gI) { this._gI.icona(this.IC[i][0], Grani.centro(.62, 0, -.03)); } }
   renderVals() {

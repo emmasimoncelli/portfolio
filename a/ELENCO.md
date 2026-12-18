@@ -94,3 +94,11 @@ I file in questa cartella hanno nomi in codice. Qui trovi da quale file original
 | a/d9593d1acfbc28ffbc069404042d17f0.jpg | linee guida di Mind, capitolo voce (foto dello schermo) | mind.html |
 | a/f96f6d32f645eefe9d30d156dbdb707d.jpg | linee guida di Mind, capitolo applicazioni (foto dello schermo) | mind.html |
 | a/00fa671925b5ab4dea87dbbc6b51cb9d.jpg | linee guida di Mind, capitolo social (foto dello schermo) | mind.html |
+| a/bbc556d1bd907b9d267cb37ee019289a.mp4 | video: navigazione finta nel sito di Underground da computer (registrata dal sito vero: entrata nella grotta, gioco "Chi offre?" con Romeo, Giulio e Cesare, un passaggio nel menù; niente eventi) | underground.html |
+| a/0d4994f41f07880ba3f7d3a8b1825d05.jpg | primo fotogramma del video qui sopra (si vede mentre carica) | underground.html |
+| a/c0b21f1d1e2f28f6351a9df5ff1853b4.mp4 | video: navigazione finta nel sito di Underground da telefono | underground.html |
+| a/3674f07d19627a95637050a2121dd856.jpg | primo fotogramma del video qui sopra | underground.html |
+| a/713a162de1d594b4f5aefd1a6ac5fa52.mp4 | video: navigazione finta nel sito di Mind da computer (registrata dal sito vero, con il cursore del sito e "Elia" scritto sul buono regalo) | mind.html |
+| a/4c469a9ed0725822598cde5ccf86e869.jpg | primo fotogramma del video qui sopra | mind.html |
+| a/c5e4bd850a495e798ce4f9c10429e657.mp4 | video: navigazione finta nel sito di Mind da telefono | mind.html |
+| a/8640086699049a296a62da8b4718682c.jpg | primo fotogramma del video qui sopra | mind.html |
